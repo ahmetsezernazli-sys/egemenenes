@@ -1,0 +1,68 @@
+:root{--ink:#FFFBEE;--gold:#FFD23F;--fun:"Fredoka","Rubik",system-ui,sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+html,body{margin:0;background:#2F6EA8}
+body{color:var(--ink);font:600 16px/1.35 var(--fun);padding:6px 8px 8px;-webkit-tap-highlight-color:transparent;overscroll-behavior:none;min-height:100dvh;
+  background:radial-gradient(120% 90% at 50% 0%,#7CC0EE 0%,#2A5F94 75%)}
+.app{max-width:1280px;margin-inline:auto;height:calc(100dvh - 14px);min-height:320px;display:grid;grid-template-rows:auto 1fr;gap:6px}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:40px}
+.back{color:#16324E;text-decoration:none;font-weight:700;font-size:15px;white-space:nowrap;background:rgba(255,255,255,.78);padding:5px 10px;border-radius:12px}
+.title{margin:0;font:700 clamp(1.2rem,3.4vw,1.9rem) var(--fun);color:#fff;text-shadow:0 3px 0 #1E4C7A,0 0 14px rgba(0,0,0,.2)}
+.bar-actions{display:flex;gap:6px}
+.icon-btn{width:40px;height:40px;border-radius:12px;border:2px solid #fff;background:#3C82C4;color:#fff;font:700 16px var(--fun);cursor:pointer;box-shadow:0 3px 0 #1E4C7A}
+.icon-btn[aria-pressed="true"]{opacity:.5}
+.screen{position:relative;min-height:0;display:grid;place-items:center}
+.stage{position:relative;width:960px;height:600px;border-radius:14px;overflow:hidden;box-shadow:0 0 0 4px #FFF6DE,0 14px 34px rgba(0,0,0,.35);background:#4E8FC9;--fs:16px}
+#cv{display:block;width:100%;height:100%;touch-action:none;cursor:crosshair}
+.card{position:absolute;inset:0;display:grid;place-items:center;background:rgba(14,36,60,.5);z-index:3;font-size:var(--fs);overflow:auto}
+.card[hidden]{display:none}
+.cin{background:#FFF8E8;color:#2A3346;border-radius:1.2em;border:5px solid #5B9BD5;padding:.8em 1.2em 1em;width:min(32em,92%);text-align:center;box-shadow:0 .5em 0 rgba(0,0,0,.2);animation:pop .3s cubic-bezier(.3,1.5,.6,1);margin:auto}
+@keyframes pop{from{transform:scale(.7);opacity:0}}
+.cin h2{margin:.1em 0 .3em;font:700 1.55em var(--fun);color:#2E6AA8}
+.cin p{margin:.35em 0}
+.cin .stars{font-size:2.2em;letter-spacing:.08em}
+.cin .owl{display:flex;gap:.6em;align-items:flex-start;text-align:left;background:#EAF3FB;border-radius:.9em;padding:.5em .7em;margin:.4em 0}
+.cin .owl b{font-size:2em;line-height:1}
+.cin table{margin:.4em auto;border-collapse:collapse}
+.cin td{padding:.15em .6em}
+.cin td:last-child{text-align:right;font-weight:700}
+.cin .rules{text-align:left;font-size:.92em;margin:.2em 0 .5em;padding-left:1.2em}
+.cin .rules li{margin:.2em 0}
+.btn{font:700 1em var(--fun);padding:.55em 1.1em;border-radius:.9em;border:0;background:#E6EEF6;color:#2A3346;box-shadow:0 .22em 0 #AFC0D0;cursor:pointer;margin:.2em}
+.btn:active{transform:translateY(.18em);box-shadow:none}
+.btn.go{background:var(--gold);color:#4A2C00;box-shadow:0 .22em 0 #B07A10}
+.btn.big{font-size:18px;justify-self:center}
+.overlay{position:fixed;inset:0;z-index:20;display:grid;place-content:safe center;justify-items:center;gap:10px;padding:14px;overflow:auto;text-align:center;
+  background:radial-gradient(90% 70% at 50% 20%,rgba(130,195,240,.98),rgba(24,60,100,.99))}
+.overlay[hidden]{display:none}
+.logo canvas{width:460px;max-width:90vw;height:auto}
+.logo h2{margin:-.2em 0 0;font:700 clamp(2.2rem,8vw,3.8rem) var(--fun);color:#fff;text-shadow:0 5px 0 #1E4C7A,0 0 24px rgba(0,0,0,.25)}
+.logo p{margin:0;font-weight:700;color:#FFF3C0}
+.tabs{display:flex;gap:6px}
+.tab{font:700 16px var(--fun);padding:8px 16px;border-radius:12px 12px 0 0;border:3px solid #CFE6FA;border-bottom:0;background:#26588A;color:#DCEBF8;cursor:pointer}
+.tab[aria-selected="true"]{background:#FFD23F;color:#4A2C00;border-color:#FFD23F}
+.box{background:rgba(14,40,70,.78);border:3px solid #CFE6FA;border-radius:18px;padding:12px;display:grid;gap:10px;width:min(760px,95vw)}
+.box[hidden]{display:none}
+.who{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.pl{display:flex;align-items:center;gap:4px;background:#143A62;border-radius:12px;padding:5px 6px;border-left:7px solid var(--pc)}
+.pl input{width:6.4em;font:700 15px var(--fun);padding:5px 7px;border-radius:9px;border:2px solid #CFE6FA;background:#0E2E50;color:#fff}
+.pl.off{opacity:.45}
+.pl.off input{pointer-events:none}
+.tg{font:700 13px var(--fun);padding:6px 8px;border-radius:9px;border:2px solid #CFE6FA;background:#26588A;color:#fff;cursor:pointer;white-space:nowrap}
+.tg[aria-pressed="true"]{background:#FFD23F;color:#4A2C00;border-color:#FFD23F}
+.lands{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.land{background:var(--lc);border-radius:14px;padding:8px 6px;display:grid;gap:5px;border:3px solid rgba(255,255,255,.55);position:relative}
+.land h3{margin:0;font:700 16px var(--fun);color:#fff;text-shadow:0 2px 0 rgba(0,0,0,.3)}
+.land .sub{font-size:12px;color:#fff;opacity:.92;margin:-3px 0 2px}
+.lvl{font:700 14px var(--fun);border:0;border-radius:10px;padding:6px 4px;background:rgba(255,255,255,.88);color:#24324A;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:4px;box-shadow:0 3px 0 rgba(0,0,0,.25)}
+.lvl .st{color:#E8A400;font-size:13px;letter-spacing:-1px}
+.lvl:disabled{opacity:.5;cursor:default}
+.land.locked::after{content:"🔒";position:absolute;inset:0;display:grid;place-items:center;font-size:34px;background:rgba(20,30,50,.45);border-radius:11px}
+.opts{display:grid;grid-template-columns:auto 1fr;gap:8px;align-items:center;text-align:left}
+.lbl{font-weight:700;color:#CFE6FA}
+.seg{display:flex;flex-wrap:wrap;gap:5px}
+.hint{margin:0;color:#DCEBF8;font-size:13.5px;max-width:760px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (max-width:700px){.lands{grid-template-columns:repeat(2,1fr)}.back-tx{display:none}.back{font-size:20px}}
+@media (max-height:500px){.logo canvas,.logo p,.hint{display:none}.logo h2{font-size:1.7rem}.overlay{gap:5px;padding:8px}.box{padding:8px;gap:6px}.land{padding:5px 4px;gap:3px}.lvl{padding:4px}.pl input{width:5.2em}}
+@media (orientation:portrait) and (max-width:700px){.screen{align-content:center;gap:8px}.screen::after{content:"Daha büyük oynamak için telefonu yan çevir ↻";color:#fff;font-size:13px;font-weight:700}}
+@media (max-height:460px){.bar{min-height:30px}.icon-btn{width:32px;height:32px;font-size:14px}.back{padding:3px 8px}.title{font-size:1.15rem}.app{gap:3px}body{padding:3px 6px 4px}.app{height:calc(100dvh - 7px)}}

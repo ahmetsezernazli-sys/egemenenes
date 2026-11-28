@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Masal Diyarı · Egemen ve Enes'in Oyunları</title>
+  <meta name="description" content="Tüm aile için karo döşeme oyunu: fırtınanın dağıttığı masal diyarını birlikte yeniden kurun! Karoları çevirip yerleştirin, çayırı çayıra, ormanı ormana, nehri nehre ekleyin. Görevleri tamamlayın, köyleri kapatın, kaleleri çevreleyin. 4 diyar, 12 bölüm, yarış modu ve bilgisayar rakipler.">
+  <meta name="theme-color" content="#4E8FC9">
+  <meta property="og:title" content="Masal Diyarı">
+  <meta property="og:description" content="Karo karo masal diyarını birlikte kurun!">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Egemen ve Enes'in Oyunları">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%238BC34A'/%3E%3Cpath d='M0 0L8 8L0 16z' fill='%232E7D32'/%3E%3Cpath d='M16 0L8 8L16 16z' fill='%23F2C94C'/%3E%3Cpath d='M0 16L8 8L16 16z' fill='%234E9BD8'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="bar">
+    <a class="back" href="../index.html" aria-label="Oyunlara dön">← <span class="back-tx">Oyunlar</span></a>
+    <h1 class="title">Masal Diyarı</h1>
+    <div class="bar-actions">
+      <button class="icon-btn" id="mute" type="button" aria-label="Sesi kapat" aria-pressed="false">♪</button>
+      <button class="icon-btn" id="helpBtn" type="button" aria-label="Nasıl oynanır">?</button>
+      <button class="icon-btn" id="menuBtn" type="button" aria-label="Ana menü">☰</button>
+    </div>
+  </header>
+  <main class="screen" id="screen">
+    <div class="stage" id="stage">
+      <canvas id="cv" width="960" height="600" aria-label="Masal diyarı haritası"></canvas>
+      <div class="card" id="card" hidden><div class="cin" id="cin"></div></div>
+    </div>
+  </main>
+</div>
+
+<div class="overlay" id="setup">
+  <div class="logo"><canvas id="logoCv" width="460" height="150" aria-hidden="true"></canvas><h2>Masal Diyarı</h2><p>Karo karo diyarı birlikte kurun!</p></div>
+  <div class="tabs" role="tablist">
+    <button class="tab" id="tabStory" type="button" role="tab" aria-selected="true">📖 Hikâye (birlikte)</button>
+    <button class="tab" id="tabRace" type="button" role="tab" aria-selected="false">🏆 Yarış</button>
+  </div>
+  <div class="box" id="boxStory">
+    <div class="who" id="storyPlayers"></div>
+    <div class="lands" id="lands"></div>
+  </div>
+  <div class="box" id="boxRace" hidden>
+    <div class="who" id="racePlayers"></div>
+    <div class="opts">
+      <span class="lbl">Diyar</span><div class="seg" id="raceLand"></div>
+      <span class="lbl">Uzunluk</span><div class="seg" id="raceLen"></div>
+    </div>
+    <button class="btn go big" id="raceGo" type="button">Yarışı başlat ▶</button>
+  </div>
+  <p class="hint">Karoyu çevir ⟳, yeşil parlayan yere koy. Kenarlar uyarsa puan kazanırsın; nehir yalnızca nehre bağlanır. Fare: tıkla koy, sağ tık ya da R çevir, sürükle kaydır, tekerlek yakınlaştır.</p>
+</div>
+
+<script src="game.js"></script>
+
+<script>
+  // sayfa adını tekleştir: /index.html ile / aynı satırda toplansın
+  window.goatcounter = {path: function(p){ return p.replace(/index\.html$/, "") || "/"; }};
+</script>
+<script data-goatcounter="https://egemenenes.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

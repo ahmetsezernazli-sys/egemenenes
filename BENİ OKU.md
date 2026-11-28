@@ -767,11 +767,16 @@ Oyunlar/
 │   ├── style.css
 │   └── game.js         ← 10 dk koşu, 7 silah × 5 seviye, 8 güçlendirme, 6 düşman + 3 boss,
 │                         3 kahraman, kalıcı yükseltmeler, ızgara çarpışma, yüzen joystick
-└── bahce-bekcileri/    ← Ortak bahçe savunması, gerçek zamanlı (İkisi birlikte)
+├── bahce-bekcileri/    ← Ortak bahçe savunması, gerçek zamanlı (İkisi birlikte)
+│   ├── index.html
+│   ├── style.css
+│   └── game.js         ← 3 harita × 8 dalga, 4 yardımcı (fıskiye/korkuluk/kedi/kovan) + alet çantası,
+│                         sandık taşıma, kürekle vurma, tohum toplama, CPU arkadaş, kayıt
+└── masal-diyari/       ← Karo döşeme, hikâye + yarış (Tüm aile)
     ├── index.html
     ├── style.css
-    └── game.js         ← 3 harita × 8 dalga, 4 yardımcı (fıskiye/korkuluk/kedi/kovan) + alet çantası,
-                          sandık taşıma, kürekle vurma, tohum toplama, CPU arkadaş, kayıt
+    └── game.js         ← Tüm aile için karo döşeme: karoları çevirip uyan kenarlara yerleştirin; görevler, köyler, kaleler.
+                          Hikâye (birlikte, 4 diyar × 3 bölüm, yıldızlar) ve yarış modu (2-4 kişi, bilgisayar rakip).
 ```
 
 ## Bilgisayarda oynamak
