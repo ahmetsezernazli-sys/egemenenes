@@ -752,11 +752,16 @@ Oyunlar/
 │   ├── style.css
 │   └── game.js         ← 3600×2400 deniz, 13 ada, 9 görev (kurtarma, kale, yılan, Kraken),
 │                         liman/tersane, otomatik nişan, CPU arkadaş, dokunmatik çubuklar, kayıt
-└── yanardag-adasi/     ← Ortak kurtarma masa oyunu (Tüm aile)
+├── yanardag-adasi/     ← Ortak kurtarma masa oyunu (Tüm aile)
+│   ├── index.html
+│   ├── style.css
+│   └── game.js         ← 11×7 ada, 4 rol (itfaiyeci/kepçeci/pilot/kaşif), 8 hayvan, yanardağ kartları,
+│                         3 zorluk, ipucu düğmesi, yıldızlı sonuç
+└── minik-insaat/       ← Sesli inşaat oyunu (Egemen)
     ├── index.html
     ├── style.css
-    └── game.js         ← 11×7 ada, 4 rol (itfaiyeci/kepçeci/pilot/kaşif), 8 hayvan, yanardağ kartları,
-                          3 zorluk, ipucu düğmesi, yıldızlı sonuç
+    └── game.js         ← 6 araç görevi (kepçe, kamyon, beton, vinç, silindir, boya),
+                          4 yapı (ev, köprü, park, kule), Şehrim haritası, kayıt
 ```
 
 ## Bilgisayarda oynamak
