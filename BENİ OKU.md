@@ -757,11 +757,16 @@ Oyunlar/
 │   ├── style.css
 │   └── game.js         ← 11×7 ada, 4 rol (itfaiyeci/kepçeci/pilot/kaşif), 8 hayvan, yanardağ kartları,
 │                         3 zorluk, ipucu düğmesi, yıldızlı sonuç
-└── minik-insaat/       ← Sesli inşaat oyunu (Egemen)
+├── minik-insaat/       ← Sesli inşaat oyunu (Egemen)
+│   ├── index.html
+│   ├── style.css
+│   └── game.js         ← 6 araç görevi (kepçe, kamyon, beton, vinç, silindir, boya),
+│                         4 yapı (ev, köprü, park, kule), Şehrim haritası, kayıt
+└── golge-ormani/       ← Hayatta kalma aksiyonu, otomatik silahlar (Enes)
     ├── index.html
     ├── style.css
-    └── game.js         ← 6 araç görevi (kepçe, kamyon, beton, vinç, silindir, boya),
-                          4 yapı (ev, köprü, park, kule), Şehrim haritası, kayıt
+    └── game.js         ← 10 dk koşu, 7 silah × 5 seviye, 8 güçlendirme, 6 düşman + 3 boss,
+                          3 kahraman, kalıcı yükseltmeler, ızgara çarpışma, yüzen joystick
 ```
 
 ## Bilgisayarda oynamak
