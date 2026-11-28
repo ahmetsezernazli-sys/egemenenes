@@ -762,11 +762,16 @@ Oyunlar/
 │   ├── style.css
 │   └── game.js         ← 6 araç görevi (kepçe, kamyon, beton, vinç, silindir, boya),
 │                         4 yapı (ev, köprü, park, kule), Şehrim haritası, kayıt
-└── golge-ormani/       ← Hayatta kalma aksiyonu, otomatik silahlar (Enes)
+├── golge-ormani/       ← Hayatta kalma aksiyonu, otomatik silahlar (Enes)
+│   ├── index.html
+│   ├── style.css
+│   └── game.js         ← 10 dk koşu, 7 silah × 5 seviye, 8 güçlendirme, 6 düşman + 3 boss,
+│                         3 kahraman, kalıcı yükseltmeler, ızgara çarpışma, yüzen joystick
+└── bahce-bekcileri/    ← Ortak bahçe savunması, gerçek zamanlı (İkisi birlikte)
     ├── index.html
     ├── style.css
-    └── game.js         ← 10 dk koşu, 7 silah × 5 seviye, 8 güçlendirme, 6 düşman + 3 boss,
-                          3 kahraman, kalıcı yükseltmeler, ızgara çarpışma, yüzen joystick
+    └── game.js         ← 3 harita × 8 dalga, 4 yardımcı (fıskiye/korkuluk/kedi/kovan) + alet çantası,
+                          sandık taşıma, kürekle vurma, tohum toplama, CPU arkadaş, kayıt
 ```
 
 ## Bilgisayarda oynamak

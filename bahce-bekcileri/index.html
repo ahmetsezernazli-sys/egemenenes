@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Bahçe Bekçileri · Egemen ve Enes'in Oyunları</title>
+  <meta name="description" content="İki kardeş için ortak bahçe savunması: salyangozlar, fareler, köstebekler, tavşanlar ve kargalar sebzelere saldırıyor! Kulübeden sandık al, taş kürsülere fıskiye, korkuluk, kedi ve arı kovanı kur, alet çantasıyla güçlendir, düşmanlara kürekle vur, tohumları topla. 3 bahçe, 24 dalga, bilgisayar arkadaş ve kolay mod.">
+  <meta name="theme-color" content="#5DAF45">
+  <meta property="og:title" content="Bahçe Bekçileri">
+  <meta property="og:description" content="Sebzeleri birlikte koruyun!">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Egemen ve Enes'in Oyunları">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%236CBF4F'/%3E%3Cpath d='M8 15l-3-9h6z' fill='%23FF8A2A'/%3E%3Cpath d='M8 6l-2-4M8 6l2-4M8 6V1' stroke='%233FA34D' stroke-width='1.5'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="bar">
+    <a class="back" href="../index.html" aria-label="Oyunlara dön">← <span class="back-tx">Oyunlar</span></a>
+    <h1 class="title">Bahçe Bekçileri</h1>
+    <div class="bar-actions">
+      <button class="icon-btn" id="mute" type="button" aria-label="Sesi kapat" aria-pressed="false">♪</button>
+      <button class="icon-btn" id="pauseBtn" type="button" aria-label="Duraklat">❚❚</button>
+      <button class="icon-btn" id="menuBtn" type="button" aria-label="Ana menü">☰</button>
+    </div>
+  </header>
+  <main class="screen" id="screen">
+    <div class="stage" id="stage">
+      <canvas id="cv" width="960" height="600" aria-label="Bahçe"></canvas>
+      <div class="card" id="card" hidden><div class="cin" id="cin"></div></div>
+    </div>
+  </main>
+</div>
+<div class="tpads" id="tpads">
+  <div class="tp p0"><button class="act" data-p="0" type="button" aria-label="1. bekçi hareket">✋</button><div class="stick" data-p="0"><i></i></div></div>
+  <div class="tp p1"><button class="act" data-p="1" type="button" aria-label="2. bekçi hareket">✋</button><div class="stick" data-p="1"><i></i></div></div>
+</div>
+
+<div class="overlay" id="setup">
+  <div class="logo"><canvas id="logoCv" width="440" height="150" aria-hidden="true"></canvas><h2>Bahçe Bekçileri</h2><p>Sebzeleri birlikte koruyun!</p></div>
+  <div class="box">
+    <div class="prow" style="--pc:#E8463F"><span class="sw"></span><input id="n0" maxlength="10" aria-label="1. bekçi adı" value="Enes"><span class="keys">WASD · F</span></div>
+    <div class="prow" style="--pc:#2E86DE"><span class="sw"></span><input id="n1" maxlength="10" aria-label="2. bekçi adı" value="Egemen"><span class="keys">Oklar · Enter</span>
+      <button class="tg" id="cpuT" type="button" aria-pressed="false">👤 İnsan</button><button class="tg" id="easyT" type="button" aria-pressed="true">⭐ Kolay</button></div>
+    <div class="maps" id="maps"></div>
+    <p class="hint">Kulübedeki sandığa gidip ✋ tuşuna bas, sandığı taş kürsüye taşı ve yine ✋ ile kur. 🧰 alet çantasını bir yardımcıya götürürsen onu güçlendirir. Düşmanlara yakından ✋ ile vurabilirsin. Tohumların üstünden geçince toplanır.</p>
+  </div>
+</div>
+
+<script src="game.js"></script>
+
+<script>
+  // sayfa adını tekleştir: /index.html ile / aynı satırda toplansın
+  window.goatcounter = {path: function(p){ return p.replace(/index\.html$/, "") || "/"; }};
+</script>
+<script data-goatcounter="https://egemenenes.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

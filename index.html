@@ -38,6 +38,8 @@
     .cover{aspect-ratio:16/9;display:grid;place-items:center;position:relative;overflow:hidden;
       background:radial-gradient(ellipse 60% 70% at 50% 40%, rgba(217,164,65,.18), transparent 70%), #0B1C1F}
     .cover svg{width:34%;height:auto}
+    .cover-bbk{background:#6CBF4F}
+    .cover-bbk svg{width:100%;height:100%}
     .cover-gor{background:#1A2A22}
     .cover-gor svg{width:100%;height:100%}
     .cover-mni{background:#7EC8FF}
@@ -425,7 +427,7 @@
   <nav class="groups" aria-label="Oyun grupları">
     <a class="gchip g-egemen" href="#egemen"><i aria-hidden="true"></i>Egemen için <b>41</b></a>
     <a class="gchip g-enes" href="#enes"><i aria-hidden="true"></i>Enes için <b>42</b></a>
-    <a class="gchip g-ikisi" href="#ikisi"><i aria-hidden="true"></i>İkisi birlikte <b>40</b></a>
+    <a class="gchip g-ikisi" href="#ikisi"><i aria-hidden="true"></i>İkisi birlikte <b>41</b></a>
     <a class="gchip g-aile" href="#aile"><i aria-hidden="true"></i>Tüm aile <b>40</b></a>
     <a class="gchip g-ders" href="ders/index.html">📚 Çalışma Köşesi</a>
   </nav>
@@ -1386,8 +1388,7 @@
       <div class="grid" id="grid-enes">
 <!-- enes:yeni oyun buraya, en üste -->
         <a class="game" href="golge-ormani/index.html">
-          <div class="cover is-new cover-gor" aria-hidden="true">
-            <span class="new">Yeni</span>
+          <div class="cover cover-gor" aria-hidden="true">
             <svg viewBox="0 0 164 102" fill="none" preserveAspectRatio="none">
               <defs><radialGradient id="gorg" cx=".5" cy=".55" r=".6"><stop offset="0" stop-color="#2E4A34"/><stop offset=".55" stop-color="#1A2A22"/><stop offset="1" stop-color="#0A0A18"/></radialGradient></defs>
               <rect width="164" height="102" fill="url(#gorg)"/>
@@ -2281,9 +2282,34 @@
     </section>
 
     <section class="group g-ikisi" id="ikisi" aria-labelledby="h-ikisi">
-      <div class="group-head"><h2 id="h-ikisi"><i aria-hidden="true"></i>İkisi birlikte</h2><p>İki kişi aynı cihazda · küçüğe yardım ayarları var · 40 oyun</p></div>
+      <div class="group-head"><h2 id="h-ikisi"><i aria-hidden="true"></i>İkisi birlikte</h2><p>İki kişi aynı cihazda · küçüğe yardım ayarları var · 41 oyun</p></div>
       <div class="grid" id="grid-ikisi">
 <!-- ikisi:yeni oyun buraya, en üste -->
+        <a class="game" href="bahce-bekcileri/index.html">
+          <div class="cover is-new cover-bbk" aria-hidden="true">
+            <span class="new">Yeni</span>
+            <svg viewBox="0 0 164 102" fill="none" preserveAspectRatio="none">
+              <rect width="164" height="102" fill="#6CBF4F"/>
+              <path d="M0 30h40l18 22h46" stroke="#A8784A" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/><path d="M0 30h40l18 22h46" stroke="#C8986A" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+              <rect x="112" y="16" width="44" height="72" rx="6" fill="#7A5230" stroke="#F2E2C8" stroke-width="2.5"/>
+              <g stroke="#2A1A10" stroke-width="1"><path d="M124 30l-3-7h6z" fill="#3FA34D"/><path d="M121 30h6l-3 9z" fill="#FF8A2A"/><circle cx="144" cy="34" r="5" fill="#8BD96A"/><circle cx="124" cy="56" r="5" fill="#E8463F"/><path d="M144 54l-3-7h6z" fill="#3FA34D"/><path d="M141 54h6l-3 9z" fill="#FF8A2A"/><circle cx="134" cy="76" r="5" fill="#8BD96A"/></g>
+              <g stroke="#2A1A10" stroke-width="1.2" stroke-linejoin="round">
+                <ellipse cx="22" cy="31" rx="9" ry="4" fill="#C8B090"/><circle cx="19" cy="26" r="6" fill="#C86A3A"/>
+                <ellipse cx="70" cy="80" rx="10" ry="5" fill="#B8B8C4"/><path d="M70 78V58M60 64h20" stroke="#8A5A2E" stroke-width="2.5"/><rect x="64" y="62" width="12" height="10" rx="2" fill="#C84A3A"/><circle cx="70" cy="56" r="4.5" fill="#F2D58A"/><path d="M63 54h14l-3-5h-8z" fill="#6A4A2A"/>
+                <rect x="34" y="60" width="10" height="12" rx="3" fill="#E8463F"/><circle cx="39" cy="55" r="5" fill="#F3C49B"/><path d="M34 54a5 5 0 0110 0z" fill="#E8463F"/>
+                <rect x="88" y="66" width="10" height="12" rx="3" fill="#2E86DE"/><circle cx="93" cy="61" r="5" fill="#F3C49B"/><path d="M88 60a5 5 0 0110 0z" fill="#2E86DE"/>
+                <path d="M46 56l8-8" stroke="#8A5A2E" stroke-width="2"/><ellipse cx="55" cy="47" rx="3" ry="4" fill="#A8B0C0" transform="rotate(-45 55 47)"/>
+                <ellipse cx="96" cy="44" rx="9" ry="7" fill="#F2EEE6"/><ellipse cx="93" cy="34" rx="2" ry="6" fill="#F2EEE6"/><ellipse cx="99" cy="34" rx="2" ry="6" fill="#F2EEE6"/>
+              </g>
+              <g fill="#FFD23F" stroke="#2A1A10" stroke-width=".8"><circle cx="58" cy="18" r="2.5"/><circle cx="66" cy="14" r="2.5"/></g>
+            </svg>
+          </div>
+          <div class="info">
+            <h3>Bahçe Bekçileri</h3>
+            <p>Sebzeleri birlikte koruyun! Kulübeden sandık al, taş kürsülere fıskiye, korkuluk, kedi ve arı kovanı kur, alet çantasıyla güçlendir. Salyangoz, fare, köstebek, tavşan ve kargalara kürekle vur, tohumları topla. 3 bahçe, 24 dalga, bilgisayar arkadaş.</p>
+            <div class="tags"><span>İkisi birlikte</span><span>Ortak savunma</span><span>3 bahçe</span></div>
+          </div>
+        </a>
         <a class="game" href="korsan-denizi/index.html">
           <div class="cover cover-kd2" aria-hidden="true">
             <svg viewBox="0 0 164 102" fill="none" preserveAspectRatio="none">
