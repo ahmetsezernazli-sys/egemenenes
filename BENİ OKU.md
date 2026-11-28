@@ -772,11 +772,16 @@ Oyunlar/
 │   ├── style.css
 │   └── game.js         ← 3 harita × 8 dalga, 4 yardımcı (fıskiye/korkuluk/kedi/kovan) + alet çantası,
 │                         sandık taşıma, kürekle vurma, tohum toplama, CPU arkadaş, kayıt
-└── masal-diyari/       ← Karo döşeme, hikâye + yarış (Tüm aile)
+├── masal-diyari/       ← Karo döşeme, hikâye + yarış (Tüm aile)
+│   ├── index.html
+│   ├── style.css
+│   └── game.js         ← Tüm aile için karo döşeme: karoları çevirip uyan kenarlara yerleştirin; görevler, köyler, kaleler.
+│                         Hikâye (birlikte, 4 diyar × 3 bölüm, yıldızlar) ve yarış modu (2-4 kişi, bilgisayar rakip).
+└── findik-yolculugu/   ← Zıplama macerası, sesli (Egemen)
     ├── index.html
     ├── style.css
-    └── game.js         ← Tüm aile için karo döşeme: karoları çevirip uyan kenarlara yerleştirin; görevler, köyler, kaleler.
-                          Hikâye (birlikte, 4 diyar × 3 bölüm, yıldızlar) ve yarış modu (2-4 kişi, bilgisayar rakip).
+    └── game.js         ← Kirpi Fındık: 4 dünya × 3 bölüm (parçalardan kurulu), elma/yıldız/arkadaş, yay, yaprakla süzülme,
+                          hareketli platform, kutu, böcek; düşünce bulut geri getirir; harita, Fındık'ın Evi, şapkalar, kayıt
 ```
 
 ## Bilgisayarda oynamak
