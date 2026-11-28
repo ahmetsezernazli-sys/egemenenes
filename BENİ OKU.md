@@ -737,11 +737,16 @@ Oyunlar/
 │   ├── style.css
 │   └── game.js         ← 4 pist (Catmull-Rom), 1-4 kişi + bilgisayar arabaları,
 │                         bonuslar, kolay direksiyon yardımı, kupa ve kürsü
-└── ejderha-yuvasi/     ← Sesli yavru ejderha bakma oyunu (Egemen)
+├── ejderha-yuvasi/     ← Sesli yavru ejderha bakma oyunu (Egemen)
+│   ├── index.html
+│   ├── style.css
+│   └── game.js         ← 8 ejderha türü, 4 bakım mini oyunu (yemek/banyo/balon/uyku),
+│                         kalplerle 4 büyüme evresi, Ejderha Adası, şapkalar, kayıt
+└── kart-kulesi/        ← Kart-zindan oyunu, deste kurma (Enes)
     ├── index.html
     ├── style.css
-    └── game.js         ← 8 ejderha türü, 4 bakım mini oyunu (yemek/banyo/balon/uyku),
-                          kalplerle 4 büyüme evresi, Ejderha Adası, şapkalar, kayıt
+    └── game.js         ← data.js: 42 kart, 17 düşman, 18 tılsım, 6 olay; art.js: çizimler;
+                          game.js: 3 katlı dallanan harita, savaş, dükkân, kamp, kayıt
 ```
 
 ## Bilgisayarda oynamak
