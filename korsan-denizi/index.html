@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Korsan Denizi · Egemen ve Enes'in Oyunları</title>
+  <meta name="description" content="İki kardeş için ortak korsan macerası: her biri kendi gemisini sürer, toplar otomatik nişan alır. Kaptan Papağan'ın dokuz görevi: harita parçaları, erzak, korsanlar, kayıp balıkçı, fener, kale kuleleri, gömülü hazine, Deniz Yılanı ve Dev Kraken. Altınla gövde, top ve yelken güçlendir. Bilgisayar arkadaş ve kolay mod, kayıt.">
+  <meta name="theme-color" content="#1E6FA8">
+  <meta property="og:title" content="Korsan Denizi">
+  <meta property="og:description" content="İki gemi, bir hazine haritası, koca bir Kraken!">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Egemen ve Enes'in Oyunları">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%232E8AD0'/%3E%3Cpath d='M3 10h10l-2 3H5z' fill='%238A5A2E'/%3E%3Cpath d='M8 2v8' stroke='%235A3A1E'/%3E%3Cpath d='M8 3l4 5H8z' fill='%23fff'/%3E%3Cpath d='M8 2h-3v2h3z' fill='%23222'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="bar">
+    <a class="back" href="../index.html" aria-label="Oyunlara dön">← <span class="back-tx">Oyunlar</span></a>
+    <h1 class="title">Korsan Denizi</h1>
+    <div class="bar-actions">
+      <button class="icon-btn" id="mute" type="button" aria-label="Sesi kapat" aria-pressed="false">♪</button>
+      <button class="icon-btn" id="pauseBtn" type="button" aria-label="Duraklat">❚❚</button>
+      <button class="icon-btn" id="menuBtn" type="button" aria-label="Ana menü">☰</button>
+    </div>
+  </header>
+  <main class="screen" id="screen">
+    <div class="stage" id="stage">
+      <canvas id="cv" width="960" height="600" aria-label="Deniz haritası"></canvas>
+      <div class="panel" id="panel" hidden><div class="pin" id="pin"></div></div>
+    </div>
+  </main>
+</div>
+<div class="tpads" id="tpads">
+  <div class="tp p0"><button class="fire" data-p="0" type="button" aria-label="1. gemi ateş">💥</button><div class="stick" data-p="0"><i></i></div></div>
+  <div class="tp p1"><button class="fire" data-p="1" type="button" aria-label="2. gemi ateş">💥</button><div class="stick" data-p="1"><i></i></div></div>
+</div>
+
+<div class="overlay" id="setup">
+  <div class="logo"><canvas id="logoCv" width="440" height="160" aria-hidden="true"></canvas><h2>Korsan Denizi</h2><p>İki gemi · Dokuz görev · Bir Kraken</p></div>
+  <div class="box">
+    <div class="prow" style="--pc:#E8463F"><span class="sw"></span><input id="n0" maxlength="10" aria-label="1. kaptan adı" value="Enes"><span class="keys">WASD · F</span></div>
+    <div class="prow" style="--pc:#2E86DE"><span class="sw"></span><input id="n1" maxlength="10" aria-label="2. kaptan adı" value="Egemen"><span class="keys">Oklar · Enter</span>
+      <button class="tg" id="cpuT" type="button" aria-pressed="false">👤 İnsan</button><button class="tg" id="easyT" type="button" aria-pressed="true">⭐ Kolay</button></div>
+    <div class="menu-btns"><button class="btn go big" id="start" type="button">⚓ Denize açıl</button><button class="btn ghost" id="cont" type="button" hidden>▶ Devam et</button></div>
+    <p class="hint">Gemini yönle; tuşu bıraktığında yavaşlar. Ateş tuşu en yakın düşmana nişan alır. Limana girince Kaptan Papağan görev verir, tersanede gemiyi güçlendirirsin. Tablette iki köşede birer çubuk ve ateş düğmesi var.</p>
+  </div>
+</div>
+
+<script src="game.js"></script>
+
+<script>
+  // sayfa adını tekleştir: /index.html ile / aynı satırda toplansın
+  window.goatcounter = {path: function(p){ return p.replace(/index\.html$/, "") || "/"; }};
+</script>
+<script data-goatcounter="https://egemenenes.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

@@ -742,11 +742,16 @@ Oyunlar/
 │   ├── style.css
 │   └── game.js         ← 8 ejderha türü, 4 bakım mini oyunu (yemek/banyo/balon/uyku),
 │                         kalplerle 4 büyüme evresi, Ejderha Adası, şapkalar, kayıt
-└── kart-kulesi/        ← Kart-zindan oyunu, deste kurma (Enes)
+├── kart-kulesi/        ← Kart-zindan oyunu, deste kurma (Enes)
+│   ├── index.html
+│   ├── style.css
+│   └── game.js         ← data.js: 42 kart, 17 düşman, 18 tılsım, 6 olay; art.js: çizimler;
+│                         game.js: 3 katlı dallanan harita, savaş, dükkân, kamp, kayıt
+└── korsan-denizi/      ← Ortak korsan macerası, iki gemi (İkisi birlikte)
     ├── index.html
     ├── style.css
-    └── game.js         ← data.js: 42 kart, 17 düşman, 18 tılsım, 6 olay; art.js: çizimler;
-                          game.js: 3 katlı dallanan harita, savaş, dükkân, kamp, kayıt
+    └── game.js         ← 3600×2400 deniz, 13 ada, 9 görev (kurtarma, kale, yılan, Kraken),
+                          liman/tersane, otomatik nişan, CPU arkadaş, dokunmatik çubuklar, kayıt
 ```
 
 ## Bilgisayarda oynamak
