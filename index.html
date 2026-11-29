@@ -38,6 +38,8 @@
     .cover{aspect-ratio:16/9;display:grid;place-items:center;position:relative;overflow:hidden;
       background:radial-gradient(ellipse 60% 70% at 50% 40%, rgba(217,164,65,.18), transparent 70%), #0B1C1F}
     .cover svg{width:34%;height:auto}
+    .cover-mpl{background:#9EDBFA}
+    .cover-mpl svg{width:100%;height:100%}
     .cover-skn{background:#5A3A8A}
     .cover-skn svg{width:100%;height:100%}
     .cover-par{background:#8ED4F8}
@@ -443,7 +445,7 @@
   </a>
 
   <nav class="groups" aria-label="Oyun grupları">
-    <a class="gchip g-egemen" href="#egemen"><i aria-hidden="true"></i>Egemen için <b>43</b></a>
+    <a class="gchip g-egemen" href="#egemen"><i aria-hidden="true"></i>Egemen için <b>44</b></a>
     <a class="gchip g-enes" href="#enes"><i aria-hidden="true"></i>Enes için <b>44</b></a>
     <a class="gchip g-ikisi" href="#ikisi"><i aria-hidden="true"></i>İkisi birlikte <b>43</b></a>
     <a class="gchip g-aile" href="#aile"><i aria-hidden="true"></i>Tüm aile <b>43</b></a>
@@ -452,9 +454,36 @@
 
   <main class="groups-main">
     <section class="group g-egemen" id="egemen" aria-labelledby="h-egemen">
-      <div class="group-head"><h2 id="h-egemen"><i aria-hidden="true"></i>Egemen için</h2><p>5 yaş · okuma gerekmez, kaybetmek yok · 43 oyun</p></div>
+      <div class="group-head"><h2 id="h-egemen"><i aria-hidden="true"></i>Egemen için</h2><p>5 yaş · okuma gerekmez, kaybetmek yok · 44 oyun</p></div>
       <div class="grid" id="grid-egemen">
 <!-- egemen:yeni oyun buraya, en üste -->
+        <a class="game" href="minik-pilot/index.html">
+          <div class="cover is-new cover-mpl" aria-hidden="true">
+            <span class="new">Yeni</span>
+            <svg viewBox="0 0 164 102" fill="none" preserveAspectRatio="none">
+              <rect width="164" height="102" fill="#9EDBFA"/>
+              <ellipse cx="34" cy="20" rx="18" ry="6" fill="#fff"/><ellipse cx="130" cy="14" rx="14" ry="5" fill="#fff"/>
+              <path d="M0 80q40-16 82-4t82-6V102H0z" fill="#7AC25A"/>
+              <g stroke="#2A2030" stroke-width=".9">
+                <rect x="112" y="58" width="30" height="32" fill="#D8503A"/><rect x="112" y="58" width="30" height="3" fill="#fff"/>
+                <path d="M126 58l3-8h10l2 8z" fill="#E8B860"/>
+                <circle cx="118" cy="50" r="5" fill="#fff"/><circle cx="116" cy="44" r="2" fill="#fff"/><circle cx="120" cy="44" r="2" fill="#fff"/>
+                <path d="M28 42l-6-10h5l6 8z" fill="#B8302A"/><ellipse cx="46" cy="44" rx="22" ry="8" fill="#E8463F"/><ellipse cx="44" cy="48" rx="11" ry="3" fill="#B8302A"/>
+                <path d="M50 38a6 6 0 0112 0z" fill="#BFE8FF"/><circle cx="56" cy="37" r="3.5" fill="#F6CDA8"/>
+                <circle cx="68" cy="44" r="3" fill="#C8C8D8"/>
+              </g>
+              <ellipse cx="71" cy="44" rx="2" ry="9" fill="rgba(60,60,70,.5)"/>
+              <path d="M50 40q-8-1-14 2" stroke="#F2C230" stroke-width="2"/>
+              <g transform="translate(88 58)"><path d="M-8-4l-6-14M8-4l6-14M0-4v-16" stroke="#5A5A6A" stroke-width=".7"/><path d="M-14-18a14 9 0 0128 0z" fill="#E8463F"/><rect x="-5" y="-5" width="10" height="9" fill="#C8925A" stroke="#2A2030" stroke-width=".7"/></g>
+              <g><ellipse cx="146" cy="28" rx="6" ry="8" fill="#F2C230"/><path d="M146 36v8" stroke="#5A5A6A" stroke-width=".6"/><ellipse cx="22" cy="62" rx="5" ry="7" fill="#3C82D8"/><path d="M22 69v7" stroke="#5A5A6A" stroke-width=".6"/></g>
+            </svg>
+          </div>
+          <div class="info">
+            <h3>Minik Pilot</h3>
+            <p>Uçağınla uç, hayvan arkadaşlara paket götür! Parmağınla uçağı yukarı aşağı sürükle, 📦 düğmesiyle paraşütlü paketi sepete bırak. Çiftlik, orman, deniz ve karlı dağlarda 12 uçuş, balonlar, yıldızlarla yeni uçak renkleri ve modelleri. Sesli, kaybetmek yok.</p>
+            <div class="tags"><span>Egemen</span><span>Uçuş ve teslimat</span><span>12 uçuş</span></div>
+          </div>
+        </a>
         <a class="game" href="neseli-ev/index.html">
           <div class="cover cover-nev" aria-hidden="true">
             <svg viewBox="0 0 164 102" fill="none" preserveAspectRatio="none">
@@ -3339,8 +3368,7 @@
       <div class="grid" id="grid-aile">
 <!-- aile:yeni oyun buraya, en üste -->
         <a class="game" href="sihirli-konak/index.html">
-          <div class="cover is-new cover-skn" aria-hidden="true">
-            <span class="new">Yeni</span>
+          <div class="cover cover-skn" aria-hidden="true">
             <svg viewBox="0 0 164 102" fill="none" preserveAspectRatio="none">
               <rect width="164" height="102" fill="#5A3A8A"/>
               <rect width="164" height="70" fill="#7A2E2E"/><g fill="#6A2626"><rect x="0" width="8" height="70"/><rect x="20" width="8" height="70"/><rect x="40" width="8" height="70"/><rect x="60" width="8" height="70"/><rect x="80" width="8" height="70"/><rect x="100" width="8" height="70"/><rect x="120" width="8" height="70"/><rect x="140" width="8" height="70"/></g>

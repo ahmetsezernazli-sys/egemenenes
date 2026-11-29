@@ -812,11 +812,16 @@ Oyunlar/
 │   ├── style.css
 │   └── game.js         ← 4 karakter (özel + yay zıplaması), yüzde/fırlatma, 3 arena (hareketli platform), eşyalar (elma/yıldız/yastık/balon),
 │                         düello/takım (2v2 CPU)/turnuva (taç), CPU 3 seviye, kolay: güvenlik balonu + az fırlatma; __pa.sim
-└── sihirli-konak/      ← Ailece kaçış / tıkla-keşfet (Tüm aile)
+├── sihirli-konak/      ← Ailece kaçış / tıkla-keşfet (Tüm aile)
+│   ├── index.html
+│   ├── style.css
+│   └── game.js         ← 3 oda (kütüphane/sera/gözlemevi), 9 bulmaca yakın planı + eşya kullanımı, adım adım 2 seviyeli ipucu,
+│                         ipucu sayısına göre yıldız, oda durumu kaydı, TTS; __sk ile uçtan uca otomatik çözüm testi
+└── minik-pilot/        ← Uçuş ve teslimat, sesli (Egemen)
     ├── index.html
     ├── style.css
-    └── game.js         ← 3 oda (kütüphane/sera/gözlemevi), 9 bulmaca yakın planı + eşya kullanımı, adım adım 2 seviyeli ipucu,
-                          ipucu sayısına göre yıldız, oda durumu kaydı, TTS; __sk ile uçtan uca otomatik çözüm testi
+    └── game.js         ← Parmakla irtifa, paraşütlü paket bırakma (iniş tahmini gölgesi, kolay modda hedefe çekme), 4 bölge × 3 uçuş,
+                          balonlar, kuşlar, hangar (renk/model yıldızla açılır), harita, kayıt; __mp.auto ile otomatik pilot testi
 ```
 
 ## Bilgisayarda oynamak
