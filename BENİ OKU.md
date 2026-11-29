@@ -792,11 +792,16 @@ Oyunlar/
 │   ├── style.css
 │   └── game.js         ← 3 kahraman (şövalye/büyücü/okçu), oda tabanlı rastgele katlar (anahtar, hazine, dükkân, merdiven),
 │                         3 zindan × 3 kat + boss, eşyalar, kaldırma, CPU arkadaş, kolay mod (oto saldırı), kayıt/devam
-└── batak/              ← İhaleli batak, tekli/eşli (Tüm aile)
+├── batak/              ← İhaleli batak, tekli/eşli (Tüm aile)
+│   ├── index.html
+│   ├── style.css
+│   └── game.js         ← 4 koltuk (insan/Kolay/Usta), ihale + koz seçimi, renge uyma/kesme/üstüne çıkma kuralları, puan tablosu,
+│                         çok kişide sıra perdesi, ipucu (Usta YZ), 4/8/12 el; __bt.sim ile kural ihlali testi
+└── neseli-ev/          ← Oyuncak ev / hayal oyunu, sesli (Egemen)
     ├── index.html
     ├── style.css
-    └── game.js         ← 4 koltuk (insan/Kolay/Usta), ihale + koz seçimi, renge uyma/kesme/üstüne çıkma kuralları, puan tablosu,
-                          çok kişide sıra perdesi, ipucu (Usta YZ), 4/8/12 el; __bt.sim ile kural ihlali testi
+    └── game.js         ← 6 oda, 7 karakter sürükle-bırak (oturma/yatma/banyo/salıncak yerleri), yiyecek ve şapka verme, dokunulan eşyalar,
+                          gece/gündüz ve oda lambaları, 14 gizli sürpriz + albüm, TTS; kayıt: bulunan sürprizler
 ```
 
 ## Bilgisayarda oynamak

@@ -38,6 +38,8 @@
     .cover{aspect-ratio:16/9;display:grid;place-items:center;position:relative;overflow:hidden;
       background:radial-gradient(ellipse 60% 70% at 50% 40%, rgba(217,164,65,.18), transparent 70%), #0B1C1F}
     .cover svg{width:34%;height:auto}
+    .cover-nev{background:#A8DCF5}
+    .cover-nev svg{width:100%;height:100%}
     .cover-btk{background:#1E6A3A}
     .cover-btk svg{width:100%;height:100%}
     .cover-khi{background:#2A2440}
@@ -435,7 +437,7 @@
   </a>
 
   <nav class="groups" aria-label="Oyun grupları">
-    <a class="gchip g-egemen" href="#egemen"><i aria-hidden="true"></i>Egemen için <b>42</b></a>
+    <a class="gchip g-egemen" href="#egemen"><i aria-hidden="true"></i>Egemen için <b>43</b></a>
     <a class="gchip g-enes" href="#enes"><i aria-hidden="true"></i>Enes için <b>43</b></a>
     <a class="gchip g-ikisi" href="#ikisi"><i aria-hidden="true"></i>İkisi birlikte <b>42</b></a>
     <a class="gchip g-aile" href="#aile"><i aria-hidden="true"></i>Tüm aile <b>42</b></a>
@@ -444,9 +446,36 @@
 
   <main class="groups-main">
     <section class="group g-egemen" id="egemen" aria-labelledby="h-egemen">
-      <div class="group-head"><h2 id="h-egemen"><i aria-hidden="true"></i>Egemen için</h2><p>5 yaş · okuma gerekmez, kaybetmek yok · 42 oyun</p></div>
+      <div class="group-head"><h2 id="h-egemen"><i aria-hidden="true"></i>Egemen için</h2><p>5 yaş · okuma gerekmez, kaybetmek yok · 43 oyun</p></div>
       <div class="grid" id="grid-egemen">
 <!-- egemen:yeni oyun buraya, en üste -->
+        <a class="game" href="neseli-ev/index.html">
+          <div class="cover is-new cover-nev" aria-hidden="true">
+            <span class="new">Yeni</span>
+            <svg viewBox="0 0 164 102" fill="none" preserveAspectRatio="none">
+              <rect width="164" height="102" fill="#A8DCF5"/>
+              <path d="M10 28L42 4h80l32 24z" fill="#C84A3A"/>
+              <rect x="14" y="28" width="136" height="70" fill="#F6E2C0"/>
+              <rect x="18" y="30" width="42" height="30" fill="#C8D8F8"/><rect x="62" y="30" width="42" height="30" fill="#D4F0C4"/><rect x="106" y="30" width="42" height="30" fill="#FBE4C8"/>
+              <rect x="18" y="64" width="42" height="30" fill="#FFF2B8"/><rect x="62" y="64" width="42" height="30" fill="#FAD4DC"/><rect x="106" y="64" width="42" height="30" fill="#CDF2F2"/>
+              <path d="M14 60h136v4H14zM14 94h136v4H14z" fill="#B07A4A"/>
+              <g stroke="#5A3A2A" stroke-width=".8">
+                <rect x="22" y="50" width="30" height="7" rx="2" fill="#7CA8E8"/><circle cx="26" cy="49" r="4" fill="#F3C49B"/>
+                <rect x="66" y="80" width="34" height="10" rx="3" fill="#E85A7A"/><rect x="78" y="70" width="10" height="11" rx="3" fill="#3C82D8"/><circle cx="83" cy="67" r="5" fill="#E8B48A"/>
+                <rect x="110" y="80" width="30" height="12" rx="5" fill="#fff"/><circle cx="118" cy="78" r="4" fill="#F3C49B"/><circle cx="124" cy="80" r="3" fill="#fff" stroke="none"/><circle cx="130" cy="79" r="3" fill="#fff" stroke="none"/>
+                <rect x="22" y="70" width="12" height="22" rx="2" fill="#E8F4FF"/><circle cx="46" cy="84" r="4" fill="#E8463F"/>
+                <path d="M124 34v14M136 34v14" stroke="#8A5A30"/><rect x="122" y="47" width="16" height="3" fill="#C8925A"/><circle cx="130" cy="43" r="4" fill="#F6CDA8"/>
+                <rect x="70" y="48" width="20" height="10" fill="#E8463F"/><circle cx="96" cy="88" r="4" fill="#F2A65A"/>
+              </g>
+              <path d="M150 16l1.8 3.7 4 .6-2.9 2.8.7 4-3.6-1.9-3.6 1.9.7-4-2.9-2.8 4-.6z" fill="#FFD23F"/>
+            </svg>
+          </div>
+          <div class="info">
+            <h3>Neşeli Ev</h3>
+            <p>Oyuncak ev! Altı odada aileyi, kediyi ve köpeği istediğin yere taşı: koltuğa oturt, yatağa yatır, küvette yıkat, salıncakta sallandır. Buzdolabından yiyecek çıkar, fırında pasta pişir, şapka tak, piyano çal. Gece ile gündüzü değiştir, 14 gizli sürprizi bul. Sesli, okuma gerekmez.</p>
+            <div class="tags"><span>Egemen</span><span>Oyuncak ev</span><span>14 sürpriz</span></div>
+          </div>
+        </a>
         <a class="game" href="findik-yolculugu/index.html">
           <div class="cover cover-fdk" aria-hidden="true">
             <svg viewBox="0 0 164 102" fill="none" preserveAspectRatio="none">
@@ -3260,8 +3289,7 @@
       <div class="grid" id="grid-aile">
 <!-- aile:yeni oyun buraya, en üste -->
         <a class="game" href="batak/index.html">
-          <div class="cover is-new cover-btk" aria-hidden="true">
-            <span class="new">Yeni</span>
+          <div class="cover cover-btk" aria-hidden="true">
             <svg viewBox="0 0 164 102" fill="none" preserveAspectRatio="none">
               <rect width="164" height="102" fill="#1E6A3A"/>
               <ellipse cx="82" cy="51" rx="70" ry="38" stroke="rgba(255,255,255,.12)" stroke-width="2"/>

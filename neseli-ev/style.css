@@ -1,0 +1,18 @@
+:root{--fun:"Fredoka","Rubik",system-ui,sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+html,body{margin:0;background:#8FD0F2}
+body{color:#fff;font:600 16px/1.35 var(--fun);padding:6px 8px 8px;-webkit-tap-highlight-color:transparent;overscroll-behavior:none;min-height:100dvh;
+  background:radial-gradient(120% 90% at 50% 0%,#C8ECFF 0%,#6CB8E4 75%);user-select:none;-webkit-user-select:none}
+.app{max-width:1280px;margin-inline:auto;height:calc(100dvh - 14px);min-height:300px;display:grid;grid-template-rows:auto 1fr;gap:6px}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:40px}
+.back{color:#2A4A6A;text-decoration:none;font-weight:700;font-size:15px;white-space:nowrap;background:rgba(255,255,255,.8);padding:5px 10px;border-radius:12px}
+.title{margin:0;font:700 clamp(1.2rem,3.4vw,1.9rem) var(--fun);color:#fff;text-shadow:0 3px 0 #C8603A,0 0 14px rgba(0,0,0,.15)}
+.bar-actions{display:flex;gap:6px}
+.icon-btn{width:40px;height:40px;border-radius:12px;border:2px solid #fff;background:#F2A65A;color:#fff;font:700 17px var(--fun);cursor:pointer;box-shadow:0 3px 0 #B8703A}
+.icon-btn[aria-pressed="true"]{opacity:.5}
+.screen{position:relative;min-height:0;display:grid;place-items:center}
+.stage{position:relative;width:960px;height:600px;border-radius:14px;overflow:hidden;box-shadow:0 0 0 4px #FFF6DE,0 14px 34px rgba(0,0,0,.25);background:#A8DCF5}
+#cv{display:block;width:100%;height:100%;touch-action:none}
+:focus-visible{outline:3px solid #FFD23F;outline-offset:2px}
+@media (max-width:620px){.back-tx{display:none}}
+@media (max-height:460px){.bar{min-height:30px}.icon-btn{width:32px;height:32px;font-size:14px}.back{padding:3px 8px}.title{font-size:1.1rem}body{padding:3px 6px 4px}.app{gap:3px;height:calc(100dvh - 7px)}}

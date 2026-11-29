@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Neşeli Ev · Egemen ve Enes'in Oyunları</title>
+  <meta name="description" content="Oyuncak ev oyunu: altı odalı evde aileyi ve kediyle köpeği istediğin yere taşı! Koltuğa oturt, yatağa yatır, küvette yıkat, buzdolabından yiyecek çıkar, fırında pasta pişir, piyano çal. Gece ile gündüzü değiştir, gizli sürprizleri bul. Sesli, okuma gerekmez, kaybetmek yok.">
+  <meta name="theme-color" content="#F2A65A">
+  <meta property="og:title" content="Neşeli Ev">
+  <meta property="og:description" content="Oyuncak ev: aileyi taşı, eşyalara dokun, sürprizleri bul!">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Egemen ve Enes'in Oyunları">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23A8DCF5'/%3E%3Cpath d='M2 8l6-5 6 5z' fill='%23D8503A'/%3E%3Crect x='3.5' y='8' width='9' height='6' fill='%23FFE6B8'/%3E%3Crect x='7' y='10' width='2.5' height='4' fill='%238A5A2E'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="bar">
+    <a class="back" href="../index.html" aria-label="Oyunlara dön">← <span class="back-tx">Oyunlar</span></a>
+    <h1 class="title">Neşeli Ev</h1>
+    <div class="bar-actions">
+      <button class="icon-btn" id="mute" type="button" aria-label="Sesi kapat" aria-pressed="false">♪</button>
+      <button class="icon-btn" id="resetBtn" type="button" aria-label="Evi toparla">🧹</button>
+    </div>
+  </header>
+  <main class="screen" id="screen">
+    <div class="stage" id="stage">
+      <canvas id="cv" width="960" height="600" aria-label="Neşeli Ev"></canvas>
+    </div>
+  </main>
+</div>
+<script src="game.js"></script>
+
+<script>
+  // sayfa adını tekleştir: /index.html ile / aynı satırda toplansın
+  window.goatcounter = {path: function(p){ return p.replace(/index\.html$/, "") || "/"; }};
+</script>
+<script data-goatcounter="https://egemenenes.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
