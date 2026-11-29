@@ -802,11 +802,16 @@ Oyunlar/
 │   ├── style.css
 │   └── game.js         ← 6 oda, 7 karakter sürükle-bırak (oturma/yatma/banyo/salıncak yerleri), yiyecek ve şapka verme, dokunulan eşyalar,
 │                         gece/gündüz ve oda lambaları, 14 gizli sürpriz + albüm, TTS; kayıt: bulunan sürprizler
-└── kopru-ustasi/       ← Köprü inşa / fizik bulmacası (Enes)
+├── kopru-ustasi/       ← Köprü inşa / fizik bulmacası (Enes)
+│   ├── index.html
+│   ├── style.css
+│   └── game.js         ← XPBD fizik (kiriş gerilimi, kırılma), yol/tahta/çelik/halat, araç-yol teması, 12 bölüm (ayak, kule, eğim),
+│                         bütçeye göre yıldız, tasarım kaydı; __ku.warren + run ile referans köprüler (bütçeler ≈ ref×1.3)
+└── pati-arenasi/       ← Platform dövüşü (İkisi birlikte)
     ├── index.html
     ├── style.css
-    └── game.js         ← XPBD fizik (kiriş gerilimi, kırılma), yol/tahta/çelik/halat, araç-yol teması, 12 bölüm (ayak, kule, eğim),
-                          bütçeye göre yıldız, tasarım kaydı; __ku.warren + run ile referans köprüler (bütçeler ≈ ref×1.3)
+    └── game.js         ← 4 karakter (özel + yay zıplaması), yüzde/fırlatma, 3 arena (hareketli platform), eşyalar (elma/yıldız/yastık/balon),
+                          düello/takım (2v2 CPU)/turnuva (taç), CPU 3 seviye, kolay: güvenlik balonu + az fırlatma; __pa.sim
 ```
 
 ## Bilgisayarda oynamak

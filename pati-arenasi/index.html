@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Pati Arenası · Egemen ve Enes'in Oyunları</title>
+  <meta name="description" content="İki kişilik sevimli platform dövüşü: Ayı, Tavşan, Kedi ya da Penguen seç, rakibini arenadan uçur! Vuruşlar yüzdeyi artırır, yüzde arttıkça daha uzağa uçarsın. Bulut adası, ağaç evi ve korsan gemisi; elma, yıldız, yastık ve balon bomba. Düello, takım ve turnuva modları, kolay mod.">
+  <meta name="theme-color" content="#FF8A5A">
+  <meta property="og:title" content="Pati Arenası">
+  <meta property="og:description" content="Rakibini arenadan uçur!">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Egemen ve Enes'in Oyunları">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23FF8A5A'/%3E%3Ccircle cx='8' cy='10' r='3.5' fill='%23fff'/%3E%3Ccircle cx='4' cy='6' r='1.6' fill='%23fff'/%3E%3Ccircle cx='7' cy='4' r='1.6' fill='%23fff'/%3E%3Ccircle cx='10' cy='4' r='1.6' fill='%23fff'/%3E%3Ccircle cx='13' cy='6' r='1.6' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="bar">
+    <a class="back" href="../index.html" aria-label="Oyunlara dön">← <span class="back-tx">Oyunlar</span></a>
+    <h1 class="title">Pati Arenası</h1>
+    <div class="bar-actions">
+      <button class="icon-btn" id="mute" type="button" aria-label="Sesi kapat" aria-pressed="false">♪</button>
+      <button class="icon-btn" id="pauseBtn" type="button" aria-label="Duraklat">❚❚</button>
+      <button class="icon-btn" id="menuBtn" type="button" aria-label="Ana menü">☰</button>
+    </div>
+  </header>
+  <main class="screen" id="screen">
+    <div class="stage" id="stage">
+      <canvas id="cv" width="960" height="600" aria-label="Arena"></canvas>
+      <div class="card" id="card" hidden><div class="cin" id="cin"></div></div>
+    </div>
+  </main>
+</div>
+<div class="tpads" id="tpads">
+  <div class="tp p0"><div class="btns"><button class="act sp" data-p="0" data-a="s" type="button" aria-label="1. oyuncu özel">✨</button><button class="act" data-p="0" data-a="a" type="button" aria-label="1. oyuncu vur">👊</button><button class="act jp" data-p="0" data-a="j" type="button" aria-label="1. oyuncu zıpla">⤒</button></div><div class="stick" data-p="0"><i></i></div></div>
+  <div class="tp p1"><div class="btns"><button class="act jp" data-p="1" data-a="j" type="button" aria-label="2. oyuncu zıpla">⤒</button><button class="act" data-p="1" data-a="a" type="button" aria-label="2. oyuncu vur">👊</button><button class="act sp" data-p="1" data-a="s" type="button" aria-label="2. oyuncu özel">✨</button></div><div class="stick" data-p="1"><i></i></div></div>
+</div>
+
+<div class="overlay" id="setup">
+  <div class="logo"><h2>Pati Arenası</h2><p>Rakibini arenadan uçur!</p></div>
+  <div class="box">
+    <div class="seg" id="modeSeg"></div>
+    <div class="pick" id="pick0"></div>
+    <div class="pick" id="pick1"></div>
+    <div class="opts"><span class="lbl">Arena</span><div class="seg" id="stageSeg"></div><span class="lbl">Can</span><div class="seg" id="stockSeg"></div></div>
+    <button class="btn go big" id="startBtn" type="button">Dövüş! ▶</button>
+  </div>
+  <p class="hint" id="keysHint">1. oyuncu: A D yürü, W zıpla, S hızlı in · F vur · G özel. 2. oyuncu: oklar · Enter vur · Sağ Shift özel. Yön tuşuyla birlikte vurunca farklı vuruşlar çıkar. Yukarı + özel: yay zıplaması (düşerken kurtarır).</p>
+</div>
+
+<script src="game.js"></script>
+
+<script>
+  // sayfa adını tekleştir: /index.html ile / aynı satırda toplansın
+  window.goatcounter = {path: function(p){ return p.replace(/index\.html$/, "") || "/"; }};
+</script>
+<script data-goatcounter="https://egemenenes.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
