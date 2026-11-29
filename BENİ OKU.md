@@ -787,11 +787,16 @@ Oyunlar/
 │   ├── style.css
 │   └── game.js         ← 8×8 izometrik ada; 3 robot (yumruk/top/kanca), böcekler saldırıyı önceden gösterir, itme/çekme/düşürme,
 │                         4 ada × 3 görev + Kraliçe boss, bonus hedef, yıldızlarla atölye geliştirmeleri, greedy bot ile denge (__kr.sim)
-└── kahraman-ikilisi/   ← Ortak zindan macerası (İkisi birlikte)
+├── kahraman-ikilisi/   ← Ortak zindan macerası (İkisi birlikte)
+│   ├── index.html
+│   ├── style.css
+│   └── game.js         ← 3 kahraman (şövalye/büyücü/okçu), oda tabanlı rastgele katlar (anahtar, hazine, dükkân, merdiven),
+│                         3 zindan × 3 kat + boss, eşyalar, kaldırma, CPU arkadaş, kolay mod (oto saldırı), kayıt/devam
+└── batak/              ← İhaleli batak, tekli/eşli (Tüm aile)
     ├── index.html
     ├── style.css
-    └── game.js         ← 3 kahraman (şövalye/büyücü/okçu), oda tabanlı rastgele katlar (anahtar, hazine, dükkân, merdiven),
-                          3 zindan × 3 kat + boss, eşyalar, kaldırma, CPU arkadaş, kolay mod (oto saldırı), kayıt/devam
+    └── game.js         ← 4 koltuk (insan/Kolay/Usta), ihale + koz seçimi, renge uyma/kesme/üstüne çıkma kuralları, puan tablosu,
+                          çok kişide sıra perdesi, ipucu (Usta YZ), 4/8/12 el; __bt.sim ile kural ihlali testi
 ```
 
 ## Bilgisayarda oynamak

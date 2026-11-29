@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Batak · Egemen ve Enes'in Oyunları</title>
+  <meta name="description" content="Ailece ihaleli batak: ihaleye gir, kozu seç, renge uy, gerekirse kozla kes, üstüne çık! Tekli ya da eşli oyun, 1-4 kişi aynı cihazda, boş koltuklara Kolay ya da Usta bilgisayar. Oynanabilir kartlar parlar, ipucu düğmesi ve puan tablosu.">
+  <meta name="theme-color" content="#1E6A3A">
+  <meta property="og:title" content="Batak">
+  <meta property="og:description" content="Ailece ihaleli batak: tekli ya da eşli.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Egemen ve Enes'in Oyunları">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%231E6A3A'/%3E%3Crect x='3' y='2' width='10' height='12' rx='1.5' fill='%23fff'/%3E%3Cpath d='M8 4c-2 2.5-3 3.5-3 5a1.8 1.8 0 003 1.2V12H8 8.5V10.2A1.8 1.8 0 0011 9c0-1.5-1-2.5-3-5z' fill='%23222'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="bar">
+    <a class="back" href="../index.html" aria-label="Oyunlara dön">← <span class="back-tx">Oyunlar</span></a>
+    <h1 class="title">Batak</h1>
+    <div class="bar-actions">
+      <button class="icon-btn" id="mute" type="button" aria-label="Sesi kapat" aria-pressed="false">♪</button>
+      <button class="icon-btn" id="scoreBtn" type="button" aria-label="Puan tablosu">📋</button>
+      <button class="icon-btn" id="helpBtn" type="button" aria-label="Kurallar">?</button>
+      <button class="icon-btn" id="menuBtn" type="button" aria-label="Ana menü">☰</button>
+    </div>
+  </header>
+  <main class="screen" id="screen">
+    <div class="stage" id="stage">
+      <canvas id="cv" width="960" height="600" aria-label="Batak masası"></canvas>
+      <div class="card" id="card" hidden><div class="cin" id="cin"></div></div>
+    </div>
+  </main>
+</div>
+
+<div class="overlay" id="setup">
+  <div class="logo"><h2>♠ Batak ♥</h2><p>Ailece ihaleli batak</p></div>
+  <div class="box">
+    <div class="seats" id="seats"></div>
+    <div class="opts">
+      <span class="lbl">Oyun</span><div class="seg" id="modeSeg"></div>
+      <span class="lbl">Uzunluk</span><div class="seg" id="lenSeg"></div>
+    </div>
+    <button class="btn go big" id="startBtn" type="button">Kartları dağıt ▶</button>
+  </div>
+  <p class="hint">Saat yönünün tersine oynanır. İhaleyi alan kozu seçer ve ilk kartı atar. Renge uymak, uyamıyorsan kozla kesmek ve elinden geliyorsa üstüne çıkmak zorunlu. Aldığın el sayısı puanın olur; ihaleyi tutturamayan ihale kadar puan kaybeder (batar).</p>
+</div>
+
+<script src="game.js"></script>
+
+<script>
+  // sayfa adını tekleştir: /index.html ile / aynı satırda toplansın
+  window.goatcounter = {path: function(p){ return p.replace(/index\.html$/, "") || "/"; }};
+</script>
+<script data-goatcounter="https://egemenenes.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
