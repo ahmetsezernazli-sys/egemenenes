@@ -852,11 +852,16 @@ Oyunlar/
 │   ├── style.css
 │   └── game.js         ← helikopter + verlet ip/sepet, kurtarma, su alıp yangın söndürme,
 │                         rüzgâr, tekne, 12 görev (bot ile süre hedefi), çoklu dokunuş
-└── kaplumbaga-yarisi/  ← Kaplumbağa Yarışı (Tüm aile): bahisli yarış
+├── kaplumbaga-yarisi/  ← Kaplumbağa Yarışı (Tüm aile): bahisli yarış
+│   ├── index.html
+│   ├── style.css
+│   └── game.js         ← yığın taşıma, etap biletleri, yaprak/çamur, büyük tahmin,
+│                         kesin etap olasılığı + Monte Carlo, kolay/usta robot, kayıt
+└── temiz-sehir/        ← Temiz Şehir (Egemen): geri dönüşüm kamyonu
     ├── index.html
     ├── style.css
-    └── game.js         ← yığın taşıma, etap biletleri, yaprak/çamur, büyük tahmin,
-                          kesin etap olasılığı + Monte Carlo, kolay/usta robot, kayıt
+    └── game.js         ← sürüş + kutu boşaltma, çöp toplama, bantta 4 renkli ayırma,
+                          sesli ipucu, şehre süs yerleştirme, 8 tur
 ```
 
 ## Bilgisayarda oynamak

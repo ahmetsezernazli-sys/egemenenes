@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Temiz Şehir · Egemen ve Enes'in Oyunları</title>
+  <meta name="description" content="Egemen'in geri dönüşüm kamyonu! Mahallede kutuları boşalt, kaldırımdaki çöpleri topla, tesiste her çöpü doğru kutuya at: plastik sarıya, kağıt maviye, cam yeşile, yemek artığı kahverengiye. Her turdan sonra şehre ağaç, fıskiye, salıncak ekle. Sesli, okuma gerekmez, 8 tur.">
+  <meta name="theme-color" content="#4CAE5A">
+  <meta property="og:title" content="Temiz Şehir">
+  <meta property="og:description" content="Topla, ayır, şehrini güzelleştir!">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Egemen ve Enes'in Oyunları">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%234CAE5A'/%3E%3Crect x='2' y='5' width='9' height='6' rx='1' fill='%23fff'/%3E%3Crect x='11' y='7' width='3.4' height='4' rx='1' fill='%23F2C230'/%3E%3Ccircle cx='5' cy='12' r='1.6' fill='%23333'/%3E%3Ccircle cx='12' cy='12' r='1.6' fill='%23333'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="bar">
+    <a class="back" href="../index.html" aria-label="Oyunlara dön">← <span class="back-tx">Oyunlar</span></a>
+    <h1 class="title">Temiz Şehir</h1>
+    <div class="bar-actions">
+      <button class="icon-btn" id="mute" type="button" aria-label="Sesi kapat" aria-pressed="false">♪</button>
+      <button class="icon-btn" id="homeBtn" type="button" aria-label="Şehir">☰</button>
+    </div>
+  </header>
+  <main class="screen" id="screen">
+    <div class="stage" id="stage">
+      <canvas id="cv" width="960" height="600" aria-label="Şehir"></canvas>
+    </div>
+  </main>
+</div>
+<script src="game.js"></script>
+
+<script>
+  // sayfa adını tekleştir: /index.html ile / aynı satırda toplansın
+  window.goatcounter = {path: function(p){ return p.replace(/index\.html$/, "") || "/"; }};
+</script>
+<script data-goatcounter="https://egemenenes.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
