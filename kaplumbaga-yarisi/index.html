@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Kaplumbağa Yarışı · Egemen ve Enes'in Oyunları</title>
+  <meta name="description" content="Ailece bahisli yarış oyunu: 5 renkli kaplumbağa pistte yarışır, ilerleyen kaplumbağa üstündekileri de sırtında taşır! Sıran gelince etap bileti al, zar at, piste yaprak ya da çamur koy veya yarışın kazananını tahmin et. Kazanma şansları çubuklarla görünür. 2-4 oyuncu, bilgisayar rakipler.">
+  <meta name="theme-color" content="#3E8E4A">
+  <meta property="og:title" content="Kaplumbağa Yarışı">
+  <meta property="og:description" content="Hangi kaplumbağa kazanacak? Tahmin et, altını topla!">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Egemen ve Enes'in Oyunları">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%233E8E4A'/%3E%3Cellipse cx='8' cy='9' rx='5' ry='3.6' fill='%23E8503A'/%3E%3Ccircle cx='13.4' cy='8.4' r='1.8' fill='%2398D070'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="bar">
+    <a class="back" href="../index.html" aria-label="Oyunlara dön">← <span class="back-tx">Oyunlar</span></a>
+    <h1 class="title">Kaplumbağa Yarışı</h1>
+    <div class="bar-actions">
+      <button class="icon-btn" id="mute" type="button" aria-label="Sesi kapat" aria-pressed="false">♪</button>
+      <button class="icon-btn" id="helpBtn" type="button" aria-label="Kurallar">?</button>
+      <button class="icon-btn" id="menuBtn" type="button" aria-label="Yeni oyun">☰</button>
+    </div>
+  </header>
+  <main class="screen" id="screen">
+    <div class="stage" id="stage">
+      <canvas id="cv" width="960" height="600" aria-label="Yarış pisti"></canvas>
+
+      <div class="ov" id="setup" hidden>
+        <div class="card">
+          <h2>🐢 Kaplumbağa Yarışı</h2>
+          <p class="sub">Kim oynuyor? Her oyuncu insan ya da bilgisayar olabilir.</p>
+          <div class="seats" id="seats"></div>
+          <div class="opts">
+            <div class="opt"><span>Şans çubukları</span>
+              <div class="seg" data-k="hints"><button type="button" data-v="1">Göster</button><button type="button" data-v="0">Gizle</button></div></div>
+            <div class="opt"><span>Bilgisayar hızı</span>
+              <div class="seg" data-k="speed"><button type="button" data-v="1">Normal</button><button type="button" data-v="2">Hızlı</button></div></div>
+          </div>
+          <div class="acts">
+            <button class="big ghost" id="contBtn" type="button" hidden>Kaldığın yerden devam</button>
+            <button class="big" id="startBtn" type="button">Başla ▶</button>
+          </div>
+          <p class="wins" id="wins"></p>
+        </div>
+      </div>
+
+      <div class="ov" id="help" hidden>
+        <div class="card help">
+          <h2>Nasıl oynanır?</h2>
+          <ol>
+            <li>5 kaplumbağa yarışır. Bir kaplumbağa yürüyünce <b>sırtındakileri de taşır</b>. Aynı karede en üstteki öndedir.</li>
+            <li>Sıran gelince <b>bir</b> şey yap:
+              <br>🎫 <b>Bilet al:</b> Bu etabı kim kazanır? Birinci gelirse biletteki altın, ikinci gelirse 1 altın; yoksa 1 altın kaybedersin.
+              <br>🎲 <b>Zar at:</b> Torbadan bir zar çıkar, o renk 1-3 kare yürür. Sen 1 altın kazanırsın.
+              <br>🍃 <b>Yaprak/Çamur koy:</b> Gelen kaplumbağa 1 ileri (yaprak) ya da 1 geri (çamur) gider, sana 1 altın.
+              <br>🏆 <b>Büyük tahmin:</b> Yarışı kim kazanır ya da kim sonuncu olur? Erken tahmin daha çok altın kazandırır (8, 5, 3, 2, 1), yanlışsa 1 altın kaybedersin.</li>
+            <li>5 zarın hepsi atılınca <b>etap biter</b>, biletler ödenir. Bir kaplumbağa bitiş çizgisini geçince yarış biter. En çok altını olan kazanır!</li>
+          </ol>
+          <div class="acts"><button class="big" id="helpOk" type="button">Anladım</button></div>
+        </div>
+      </div>
+
+      <div class="ov" id="over" hidden>
+        <div class="card">
+          <h2 id="overT">🏆</h2>
+          <p class="sub" id="overS"></p>
+          <div class="stats" id="overStats"></div>
+          <div class="acts">
+            <button class="big ghost" id="setupBtn" type="button">Ayarlar</button>
+            <button class="big" id="againBtn" type="button">Yeni yarış ▶</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+<script src="game.js"></script>
+
+<script>
+  // sayfa adını tekleştir: /index.html ile / aynı satırda toplansın
+  window.goatcounter = {path: function(p){ return p.replace(/index\.html$/, "") || "/"; }};
+</script>
+<script data-goatcounter="https://egemenenes.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

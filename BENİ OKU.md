@@ -847,11 +847,16 @@ Oyunlar/
 │   ├── style.css
 │   └── game.js         ← zemin/ray fiziği, ollie/kickflip/heelflip/grab/takla kombo,
 │                         12 pist (bot ile hedef+harf ayarı), garaj
-└── kurtarma-helikopteri/← Kurtarma Helikopteri (İkisi): pilot + vinççi ortak görev
+├── kurtarma-helikopteri/← Kurtarma Helikopteri (İkisi): pilot + vinççi ortak görev
+│   ├── index.html
+│   ├── style.css
+│   └── game.js         ← helikopter + verlet ip/sepet, kurtarma, su alıp yangın söndürme,
+│                         rüzgâr, tekne, 12 görev (bot ile süre hedefi), çoklu dokunuş
+└── kaplumbaga-yarisi/  ← Kaplumbağa Yarışı (Tüm aile): bahisli yarış
     ├── index.html
     ├── style.css
-    └── game.js         ← helikopter + verlet ip/sepet, kurtarma, su alıp yangın söndürme,
-                          rüzgâr, tekne, 12 görev (bot ile süre hedefi), çoklu dokunuş
+    └── game.js         ← yığın taşıma, etap biletleri, yaprak/çamur, büyük tahmin,
+                          kesin etap olasılığı + Monte Carlo, kolay/usta robot, kayıt
 ```
 
 ## Bilgisayarda oynamak
