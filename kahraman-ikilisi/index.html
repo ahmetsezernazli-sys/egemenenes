@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Kahraman İkilisi · Egemen ve Enes'in Oyunları</title>
+  <meta name="description" content="İki kardeş için ortak zindan macerası: Şövalye, Büyücü ya da Okçu seçin, her seferinde değişen odalarda canavarlarla birlikte savaşın! Anahtarlar, hazine sandıkları, dükkân, güçlendirmeler, düşen arkadaşı kaldırma ve üç dev boss. Bilgisayar arkadaş ve kolay mod.">
+  <meta name="theme-color" content="#2A2440">
+  <meta property="og:title" content="Kahraman İkilisi">
+  <meta property="og:description" content="İki kahraman, üç zindan, üç dev boss!">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Egemen ve Enes'in Oyunları">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%232A2440'/%3E%3Cpath d='M4 12L11 3l1 1-7 9z' fill='%23E0E4F0'/%3E%3Cpath d='M3 11l2 2' stroke='%23F2B530' stroke-width='2'/%3E%3Ccircle cx='12' cy='12' r='2.5' fill='%233C82D8'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="bar">
+    <a class="back" href="../index.html" aria-label="Oyunlara dön">← <span class="back-tx">Oyunlar</span></a>
+    <h1 class="title">Kahraman İkilisi</h1>
+    <div class="bar-actions">
+      <button class="icon-btn" id="mute" type="button" aria-label="Sesi kapat" aria-pressed="false">♪</button>
+      <button class="icon-btn" id="pauseBtn" type="button" aria-label="Duraklat">❚❚</button>
+      <button class="icon-btn" id="menuBtn" type="button" aria-label="Ana menü">☰</button>
+    </div>
+  </header>
+  <main class="screen" id="screen">
+    <div class="stage" id="stage">
+      <canvas id="cv" width="960" height="600" aria-label="Zindan"></canvas>
+      <div class="card" id="card" hidden><div class="cin" id="cin"></div></div>
+    </div>
+  </main>
+</div>
+<div class="tpads" id="tpads">
+  <div class="tp p0"><div class="btns"><button class="act sp" data-p="0" data-a="s" type="button" aria-label="1. kahraman özel güç">✨</button><button class="act" data-p="0" data-a="a" type="button" aria-label="1. kahraman saldır">⚔</button></div><div class="stick" data-p="0"><i></i></div></div>
+  <div class="tp p1"><div class="btns"><button class="act" data-p="1" data-a="a" type="button" aria-label="2. kahraman saldır">⚔</button><button class="act sp" data-p="1" data-a="s" type="button" aria-label="2. kahraman özel güç">✨</button></div><div class="stick" data-p="1"><i></i></div></div>
+</div>
+
+<div class="overlay" id="setup">
+  <div class="logo"><h2>Kahraman İkilisi</h2><p>Birlikte zindana inin!</p></div>
+  <div class="box">
+    <div class="prow" style="--pc:#E8463F"><input id="n0" maxlength="10" aria-label="1. oyuncu adı" value="Enes"><div class="heroes" data-p="0"></div><button class="tg" id="easy0" type="button" aria-pressed="false">⭐ Kolay</button><span class="keys">WASD · F saldır · G özel</span></div>
+    <div class="prow" style="--pc:#2E86DE"><input id="n1" maxlength="10" aria-label="2. oyuncu adı" value="Egemen"><div class="heroes" data-p="1"></div><button class="tg" id="easy1" type="button" aria-pressed="true">⭐ Kolay</button><button class="tg" id="cpuT" type="button" aria-pressed="false">👤 İnsan</button><span class="keys">Oklar · Enter saldır · Shift özel</span></div>
+    <div class="dungeons" id="dungeons"></div>
+    <div class="row-btns"><button class="btn go" id="contBtn" type="button" hidden>Devam et ▶</button></div>
+  </div>
+  <p class="hint">Saldırılar en yakın canavara kendiliğinden nişan alır. Kolay modda kahraman kendi kendine saldırır ve 2 kalbi fazladır. Düşen arkadaşının yanında durarak onu kaldırabilirsin. Kapılar oda temizlenince açılır.</p>
+</div>
+
+<script src="game.js"></script>
+
+<script>
+  // sayfa adını tekleştir: /index.html ile / aynı satırda toplansın
+  window.goatcounter = {path: function(p){ return p.replace(/index\.html$/, "") || "/"; }};
+</script>
+<script data-goatcounter="https://egemenenes.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

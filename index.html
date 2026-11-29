@@ -38,6 +38,8 @@
     .cover{aspect-ratio:16/9;display:grid;place-items:center;position:relative;overflow:hidden;
       background:radial-gradient(ellipse 60% 70% at 50% 40%, rgba(217,164,65,.18), transparent 70%), #0B1C1F}
     .cover svg{width:34%;height:auto}
+    .cover-khi{background:#2A2440}
+    .cover-khi svg{width:100%;height:100%}
     .cover-krb{background:#1E3058}
     .cover-krb svg{width:100%;height:100%}
     .cover-fdk{background:#9EDBFA}
@@ -433,7 +435,7 @@
   <nav class="groups" aria-label="Oyun grupları">
     <a class="gchip g-egemen" href="#egemen"><i aria-hidden="true"></i>Egemen için <b>42</b></a>
     <a class="gchip g-enes" href="#enes"><i aria-hidden="true"></i>Enes için <b>43</b></a>
-    <a class="gchip g-ikisi" href="#ikisi"><i aria-hidden="true"></i>İkisi birlikte <b>41</b></a>
+    <a class="gchip g-ikisi" href="#ikisi"><i aria-hidden="true"></i>İkisi birlikte <b>42</b></a>
     <a class="gchip g-aile" href="#aile"><i aria-hidden="true"></i>Tüm aile <b>41</b></a>
     <a class="gchip g-ders" href="ders/index.html">📚 Çalışma Köşesi</a>
   </nav>
@@ -1422,8 +1424,7 @@
       <div class="grid" id="grid-enes">
 <!-- enes:yeni oyun buraya, en üste -->
         <a class="game" href="kalkan-robotlari/index.html">
-          <div class="cover is-new cover-krb" aria-hidden="true">
-            <span class="new">Yeni</span>
+          <div class="cover cover-krb" aria-hidden="true">
             <svg viewBox="0 0 164 102" fill="none" preserveAspectRatio="none">
               <rect width="164" height="102" fill="#1E3058"/>
               <path d="M82 22l62 31-62 31-62-31z" fill="#7CC05A"/><path d="M20 53l62 31v8L20 61z" fill="#6A4A2E"/><path d="M144 53l-62 31v8l62-31z" fill="#4E3420"/>
@@ -2339,9 +2340,35 @@
     </section>
 
     <section class="group g-ikisi" id="ikisi" aria-labelledby="h-ikisi">
-      <div class="group-head"><h2 id="h-ikisi"><i aria-hidden="true"></i>İkisi birlikte</h2><p>İki kişi aynı cihazda · küçüğe yardım ayarları var · 41 oyun</p></div>
+      <div class="group-head"><h2 id="h-ikisi"><i aria-hidden="true"></i>İkisi birlikte</h2><p>İki kişi aynı cihazda · küçüğe yardım ayarları var · 42 oyun</p></div>
       <div class="grid" id="grid-ikisi">
 <!-- ikisi:yeni oyun buraya, en üste -->
+        <a class="game" href="kahraman-ikilisi/index.html">
+          <div class="cover is-new cover-khi" aria-hidden="true">
+            <span class="new">Yeni</span>
+            <svg viewBox="0 0 164 102" fill="none" preserveAspectRatio="none">
+              <rect width="164" height="102" fill="#2A2440"/>
+              <rect x="8" y="10" width="148" height="84" fill="#5A5468"/>
+              <path d="M8 10h148v10H8z" fill="#7A7090"/><path d="M74 10h16v10H74z" fill="#1A1426"/>
+              <g fill="#625C70"><rect x="8" y="20" width="18" height="18"/><rect x="44" y="20" width="18" height="18"/><rect x="80" y="20" width="18" height="18"/><rect x="116" y="20" width="18" height="18"/><rect x="26" y="38" width="18" height="18"/><rect x="62" y="38" width="18" height="18"/><rect x="98" y="38" width="18" height="18"/><rect x="134" y="38" width="18" height="18"/><rect x="8" y="56" width="18" height="18"/><rect x="44" y="56" width="18" height="18"/><rect x="80" y="56" width="18" height="18"/><rect x="116" y="56" width="18" height="18"/><rect x="26" y="74" width="18" height="18"/><rect x="62" y="74" width="18" height="18"/><rect x="98" y="74" width="18" height="18"/><rect x="134" y="74" width="18" height="18"/></g>
+              <g stroke="#1A1020" stroke-width=".8">
+                <rect x="38" y="60" width="13" height="12" fill="#E8463F"/><circle cx="44.5" cy="54" r="6" fill="#F3C49B"/><path d="M38 53a6.5 6.5 0 0113 0z" fill="#B8BCC8"/><ellipse cx="36" cy="64" rx="4" ry="6" fill="#8A8EA0"/>
+                <path d="M53 66l14-12" stroke="#E0E4F0" stroke-width="2.5"/>
+                <path d="M62 70h14l-2-12h-10z" fill="#3C82D8"/><circle cx="69" cy="52" r="6" fill="#F3C49B"/><path d="M61 49h16l-8-14z" fill="#1E4E90"/>
+                <circle cx="80" cy="44" r="4" fill="#8AE0FF"/><path d="M80 48v22" stroke="#8A5A2E" stroke-width="2"/>
+                <circle cx="96" cy="40" r="6" fill="#DFF4FF" stroke="none"/>
+              </g>
+              <g transform="translate(122 52)" stroke="#1A1020" stroke-width=".8"><path d="M-9 -4l-22 -14 6 14z M9 -4l22 -14 -6 14z" fill="#9A2A20"/><ellipse cx="0" cy="4" rx="13" ry="10" fill="#D83A2A"/><ellipse cx="0" cy="-8" rx="9" ry="7" fill="#D83A2A"/><circle cx="-3.5" cy="-9" r="2" fill="#FFE07A"/><circle cx="3.5" cy="-9" r="2" fill="#FFE07A"/><path d="M-5 -14l-3 -6 5 4z M5 -14l3 -6 -5 4z" fill="#F2C080"/></g>
+              <g fill="#FF8A2A"><circle cx="108" cy="62" r="3.5"/><circle cx="100" cy="68" r="3"/></g>
+              <path d="M10 4h10M144 4h10" stroke="#FF4A6A" stroke-width="5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="info">
+            <h3>Kahraman İkilisi</h3>
+            <p>Birlikte zindana inin! Şövalye, Büyücü ya da Okçu seçin, her seferinde değişen odalarda canavarlarla savaşın. Anahtar bul, hazine sandığından güç al, Tüccar Kurbağa'dan alışveriş yap, düşen arkadaşını kaldır. 3 zindan, 9 kat, 3 dev boss, bilgisayar arkadaş ve kolay mod.</p>
+            <div class="tags"><span>İkisi birlikte</span><span>Zindan macerası</span><span>3 boss</span></div>
+          </div>
+        </a>
         <a class="game" href="bahce-bekcileri/index.html">
           <div class="cover cover-bbk" aria-hidden="true">
             <svg viewBox="0 0 164 102" fill="none" preserveAspectRatio="none">
