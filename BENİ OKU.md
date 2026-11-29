@@ -797,11 +797,16 @@ Oyunlar/
 │   ├── style.css
 │   └── game.js         ← 4 koltuk (insan/Kolay/Usta), ihale + koz seçimi, renge uyma/kesme/üstüne çıkma kuralları, puan tablosu,
 │                         çok kişide sıra perdesi, ipucu (Usta YZ), 4/8/12 el; __bt.sim ile kural ihlali testi
-└── neseli-ev/          ← Oyuncak ev / hayal oyunu, sesli (Egemen)
+├── neseli-ev/          ← Oyuncak ev / hayal oyunu, sesli (Egemen)
+│   ├── index.html
+│   ├── style.css
+│   └── game.js         ← 6 oda, 7 karakter sürükle-bırak (oturma/yatma/banyo/salıncak yerleri), yiyecek ve şapka verme, dokunulan eşyalar,
+│                         gece/gündüz ve oda lambaları, 14 gizli sürpriz + albüm, TTS; kayıt: bulunan sürprizler
+└── kopru-ustasi/       ← Köprü inşa / fizik bulmacası (Enes)
     ├── index.html
     ├── style.css
-    └── game.js         ← 6 oda, 7 karakter sürükle-bırak (oturma/yatma/banyo/salıncak yerleri), yiyecek ve şapka verme, dokunulan eşyalar,
-                          gece/gündüz ve oda lambaları, 14 gizli sürpriz + albüm, TTS; kayıt: bulunan sürprizler
+    └── game.js         ← XPBD fizik (kiriş gerilimi, kırılma), yol/tahta/çelik/halat, araç-yol teması, 12 bölüm (ayak, kule, eğim),
+                          bütçeye göre yıldız, tasarım kaydı; __ku.warren + run ile referans köprüler (bütçeler ≈ ref×1.3)
 ```
 
 ## Bilgisayarda oynamak
