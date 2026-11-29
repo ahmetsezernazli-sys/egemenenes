@@ -832,11 +832,16 @@ Oyunlar/
 │   ├── style.css
 │   └── game.js         ← Sol/sağ kürek tork + ileri itki, akıntı alanı, omurga sürtünmesi, kaya/kütük/girdap/buz, ördek kurtarma, altın,
 │                         3 nehir × 3 bölüm, CPU kürekçi, kolay (geniş nehir + düzeltme), sıkışma dalgası; __km.auto ile 36/36 bitirme testi
-└── zar-kralligi/       ← Zar Krallığı (Tüm aile): altıgen adada zar savaşı
+├── zar-kralligi/       ← Zar Krallığı (Tüm aile): altıgen adada zar savaşı
+│   ├── index.html
+│   ├── style.css
+│   └── game.js         ← hex harita üretimi, zar olasılık tablosu,
+│                         kolay/usta robot, kayıt, krallık defteri
+└── minik-kuafor/       ← Minik Kuaför (Egemen): saç teli fiziğiyle kuaför
     ├── index.html
     ├── style.css
-    └── game.js         ← hex harita üretimi, zar olasılık tablosu,
-                          kolay/usta robot, kayıt, krallık defteri
+    └── game.js         ← verlet saç telleri, kes/tara/su/fön/iksir/boya/bigudi/jöle,
+                          süsler, 8 müşteri istekleri, fotoğraf albümü
 ```
 
 ## Bilgisayarda oynamak

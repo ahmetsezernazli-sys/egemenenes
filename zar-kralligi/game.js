@@ -279,7 +279,7 @@
     store.games = (store.games || 0) + 1; store.save = null; persist();
     for (let k = 0; k < 6; k++) setTimeout(() => burst(120 + Math.random() * 720, 80 + Math.random() * 260, COLS[k % 4].c, 30), k * 220);
     sfx.fanfare();
-    setTimeout(() => showOver(w), fast ? 0 : 1400);
+    const g0 = G; setTimeout(() => { if (G === g0 && G.P[w]) showOver(w); }, fast ? 0 : 1400);
   }
   function showOver(w) {
     const p = G.P[w], h = p.type === "h";
