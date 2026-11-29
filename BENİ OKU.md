@@ -777,11 +777,16 @@ Oyunlar/
 │   ├── style.css
 │   └── game.js         ← Tüm aile için karo döşeme: karoları çevirip uyan kenarlara yerleştirin; görevler, köyler, kaleler.
 │                         Hikâye (birlikte, 4 diyar × 3 bölüm, yıldızlar) ve yarış modu (2-4 kişi, bilgisayar rakip).
-└── findik-yolculugu/   ← Zıplama macerası, sesli (Egemen)
+├── findik-yolculugu/   ← Zıplama macerası, sesli (Egemen)
+│   ├── index.html
+│   ├── style.css
+│   └── game.js         ← Kirpi Fındık: 4 dünya × 3 bölüm (parçalardan kurulu), elma/yıldız/arkadaş, yay, yaprakla süzülme,
+│                         hareketli platform, kutu, böcek; düşünce bulut geri getirir; harita, Fındık'ın Evi, şapkalar, kayıt
+└── kalkan-robotlari/   ← Sıra tabanlı taktik (Enes)
     ├── index.html
     ├── style.css
-    └── game.js         ← Kirpi Fındık: 4 dünya × 3 bölüm (parçalardan kurulu), elma/yıldız/arkadaş, yay, yaprakla süzülme,
-                          hareketli platform, kutu, böcek; düşünce bulut geri getirir; harita, Fındık'ın Evi, şapkalar, kayıt
+    └── game.js         ← 8×8 izometrik ada; 3 robot (yumruk/top/kanca), böcekler saldırıyı önceden gösterir, itme/çekme/düşürme,
+                          4 ada × 3 görev + Kraliçe boss, bonus hedef, yıldızlarla atölye geliştirmeleri, greedy bot ile denge (__kr.sim)
 ```
 
 ## Bilgisayarda oynamak

@@ -38,6 +38,8 @@
     .cover{aspect-ratio:16/9;display:grid;place-items:center;position:relative;overflow:hidden;
       background:radial-gradient(ellipse 60% 70% at 50% 40%, rgba(217,164,65,.18), transparent 70%), #0B1C1F}
     .cover svg{width:34%;height:auto}
+    .cover-krb{background:#1E3058}
+    .cover-krb svg{width:100%;height:100%}
     .cover-fdk{background:#9EDBFA}
     .cover-fdk svg{width:100%;height:100%}
     .cover-mdy{background:#7CC0EE}
@@ -430,7 +432,7 @@
 
   <nav class="groups" aria-label="Oyun grupları">
     <a class="gchip g-egemen" href="#egemen"><i aria-hidden="true"></i>Egemen için <b>42</b></a>
-    <a class="gchip g-enes" href="#enes"><i aria-hidden="true"></i>Enes için <b>42</b></a>
+    <a class="gchip g-enes" href="#enes"><i aria-hidden="true"></i>Enes için <b>43</b></a>
     <a class="gchip g-ikisi" href="#ikisi"><i aria-hidden="true"></i>İkisi birlikte <b>41</b></a>
     <a class="gchip g-aile" href="#aile"><i aria-hidden="true"></i>Tüm aile <b>41</b></a>
     <a class="gchip g-ders" href="ders/index.html">📚 Çalışma Köşesi</a>
@@ -442,8 +444,7 @@
       <div class="grid" id="grid-egemen">
 <!-- egemen:yeni oyun buraya, en üste -->
         <a class="game" href="findik-yolculugu/index.html">
-          <div class="cover is-new cover-fdk" aria-hidden="true">
-            <span class="new">Yeni</span>
+          <div class="cover cover-fdk" aria-hidden="true">
             <svg viewBox="0 0 164 102" fill="none" preserveAspectRatio="none">
               <rect width="164" height="102" fill="#9EDBFA"/>
               <circle cx="140" cy="20" r="11" fill="#FFF3C0"/>
@@ -1417,9 +1418,32 @@
     </section>
 
     <section class="group g-enes" id="enes" aria-labelledby="h-enes">
-      <div class="group-head"><h2 id="h-enes"><i aria-hidden="true"></i>Enes için</h2><p>12 yaş · rekorlar, bölümler, zorluk seviyeleri · 42 oyun</p></div>
+      <div class="group-head"><h2 id="h-enes"><i aria-hidden="true"></i>Enes için</h2><p>12 yaş · rekorlar, bölümler, zorluk seviyeleri · 43 oyun</p></div>
       <div class="grid" id="grid-enes">
 <!-- enes:yeni oyun buraya, en üste -->
+        <a class="game" href="kalkan-robotlari/index.html">
+          <div class="cover is-new cover-krb" aria-hidden="true">
+            <span class="new">Yeni</span>
+            <svg viewBox="0 0 164 102" fill="none" preserveAspectRatio="none">
+              <rect width="164" height="102" fill="#1E3058"/>
+              <path d="M82 22l62 31-62 31-62-31z" fill="#7CC05A"/><path d="M20 53l62 31v8L20 61z" fill="#6A4A2E"/><path d="M144 53l-62 31v8l62-31z" fill="#4E3420"/>
+              <path d="M82 22l15.5 7.75-15.5 7.75-15.5-7.75z M51 37.5l15.5 7.75-15.5 7.75-15.5-7.75z M113 37.5l15.5 7.75-15.5 7.75-15.5-7.75z M82 53l15.5 7.75-15.5 7.75-15.5-7.75z" fill="#5E9E44"/>
+              <path d="M97.5 45.25l15.5 7.75-15.5 7.75-15.5-7.75z" fill="#3E8AC8"/>
+              <path d="M113 53l15.5 7.75-15.5 7.75-15.5-7.75z" fill="rgba(255,60,50,.6)" stroke="#FF5A4A" stroke-width="1.2"/>
+              <g stroke="#1A1A24" stroke-width=".7"><path d="M106 36l8-4 8 4v-9l-8-4-8 4z" fill="#E0D0D8"/><path d="M104 28l10-8 10 8-10 4z" fill="#C84A3A"/></g>
+              <g stroke="#1A1A24" stroke-width=".7"><rect x="44" y="32" width="14" height="12" fill="#E8463F"/><rect x="47" y="25" width="9" height="7" fill="#E8463F"/><rect x="48.5" y="27" width="5" height="2" fill="#7CF0FF"/><circle cx="41" cy="42" r="4" fill="#E8463F"/><circle cx="61" cy="42" r="4" fill="#E8463F"/></g>
+              <g stroke="#1A1A24" stroke-width=".7"><rect x="73" y="44" width="13" height="11" fill="#3C82D8"/><rect x="75" y="38" width="9" height="6" fill="#3C82D8"/><path d="M84 40l6-7 2 2-6 6z" fill="#3A3A4A"/></g>
+              <g stroke="#1A1A24" stroke-width=".7"><ellipse cx="121" cy="56" rx="7" ry="5" fill="#9A5AD8"/><circle cx="121" cy="50" r="4" fill="#B07AE8"/><circle cx="119.5" cy="49.5" r="1.3" fill="#fff"/><circle cx="122.5" cy="49.5" r="1.3" fill="#fff"/></g>
+              <path d="M117 56l-8 -1" stroke="#FF5A4A" stroke-width="2"/>
+              <circle cx="113" cy="44" r="5" fill="#C82A2A"/><text x="113" y="46.5" font-size="7" text-anchor="middle" fill="#fff" font-family="sans-serif" font-weight="700">!</text>
+            </svg>
+          </div>
+          <div class="info">
+            <h3>Kalkan Robotları</h3>
+            <p>Sıra tabanlı taktik: Yumrukçu, Topçu ve Kancacı robotlarla adaları böcek istilasından koru! Böcekler saldıracakları yeri önceden gösterir; onları it, çek, suya ve lava düşür, birbirine vurdur. 4 ada, 12 görev, bonus hedefler, atölyede geliştirmeler ve Kraliçe boss'u.</p>
+            <div class="tags"><span>Enes</span><span>Taktik</span><span>12 görev</span></div>
+          </div>
+        </a>
         <a class="game" href="golge-ormani/index.html">
           <div class="cover cover-gor" aria-hidden="true">
             <svg viewBox="0 0 164 102" fill="none" preserveAspectRatio="none">
