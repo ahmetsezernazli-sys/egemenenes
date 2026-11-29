@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Zar Krallığı · Egemen ve Enes'in Oyunları</title>
+  <meta name="description" content="Ailece oynanan zar strateji oyunu: 2-4 krallık altıgen adada bölge bölge savaşır. Zar yığınınla komşuna saldır, toplamın büyükse bölge senin! Tur sonunda en büyük bağlı toprağın kadar yeni zar gelir. Her oyunda yeni harita, kazanma yüzdesi ipucu, kolay ve usta bilgisayar rakipler.">
+  <meta name="theme-color" content="#2C6E9E">
+  <meta property="og:title" content="Zar Krallığı">
+  <meta property="og:description" content="Zarlarını at, adayı fethet!">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Egemen ve Enes'in Oyunları">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%232C6E9E'/%3E%3Crect x='3' y='3' width='10' height='10' rx='2' fill='%23E5533D'/%3E%3Ccircle cx='6' cy='6' r='1.2' fill='%23fff'/%3E%3Ccircle cx='10' cy='10' r='1.2' fill='%23fff'/%3E%3Ccircle cx='8' cy='8' r='1.2' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="bar">
+    <a class="back" href="../index.html" aria-label="Oyunlara dön">← <span class="back-tx">Oyunlar</span></a>
+    <h1 class="title">Zar Krallığı</h1>
+    <div class="bar-actions">
+      <button class="icon-btn" id="mute" type="button" aria-label="Sesi kapat" aria-pressed="false">♪</button>
+      <button class="icon-btn" id="helpBtn" type="button" aria-label="Kurallar">?</button>
+      <button class="icon-btn" id="menuBtn" type="button" aria-label="Yeni oyun">☰</button>
+    </div>
+  </header>
+  <main class="screen" id="screen">
+    <div class="stage" id="stage">
+      <canvas id="cv" width="960" height="600" aria-label="Ada haritası"></canvas>
+
+      <div class="ov" id="setup" hidden>
+        <div class="card">
+          <h2>👑 Zar Krallığı</h2>
+          <p class="sub">Kim oynuyor? Her krallık bir insan ya da bilgisayar olabilir.</p>
+          <div class="seats" id="seats"></div>
+          <div class="opts">
+            <div class="opt"><span>Hedef</span>
+              <div class="seg" data-k="goal"><button type="button" data-v="maj">Kısa oyun (çoğunluk)</button><button type="button" data-v="all">Tam fetih</button></div></div>
+            <div class="opt"><span>Ada</span>
+              <div class="seg" data-k="size"><button type="button" data-v="6">Küçük</button><button type="button" data-v="8">Orta</button><button type="button" data-v="10">Büyük</button></div></div>
+            <div class="opt"><span>Bilgisayar hızı</span>
+              <div class="seg" data-k="speed"><button type="button" data-v="1">Normal</button><button type="button" data-v="2">Hızlı</button></div></div>
+          </div>
+          <div class="acts">
+            <button class="big ghost" id="contBtn" type="button" hidden>Kaldığın yerden devam</button>
+            <button class="big" id="startBtn" type="button">Başla ▶</button>
+          </div>
+          <p class="wins" id="wins"></p>
+        </div>
+      </div>
+
+      <div class="ov" id="help" hidden>
+        <div class="card help">
+          <h2>Nasıl oynanır?</h2>
+          <ol>
+            <li><b>Kendi bölgene</b> dokun (en az 2 zarı olmalı).</li>
+            <li>Sonra <b>komşu düşman bölgeye</b> dokun: saldırırsın!</li>
+            <li>İki taraf da zarlarını atar. <b>Toplamı büyük olan kazanır.</b> Eşitlikte savunan kazanır.</li>
+            <li>Kazanırsan zarların yeni bölgeye geçer, arkada 1 zar kalır. Kaybedersen 1 zarın kalır.</li>
+            <li>Bitince <b>Turu Bitir</b>. En büyük <b>birbirine bağlı</b> toprağın kadar yeni zar gelir!</li>
+            <li>Bölgelerdeki <b>%</b> etiketi kazanma şansın: yeşil iyi, kırmızı riskli.</li>
+          </ol>
+          <p class="sub">İpucu: Topraklarını birleştir. Bağlı toprağın ne kadar büyükse o kadar çok zar gelir. Bir bölgede en fazla 8 zar olur, fazlası yedekte bekler.</p>
+          <div class="acts"><button class="big" id="helpOk" type="button">Anladım</button></div>
+        </div>
+      </div>
+
+      <div class="ov" id="over" hidden>
+        <div class="card">
+          <h2 id="overT">👑</h2>
+          <p class="sub" id="overS"></p>
+          <div class="stats" id="overStats"></div>
+          <div class="acts">
+            <button class="big ghost" id="setupBtn" type="button">Ayarlar</button>
+            <button class="big" id="againBtn" type="button">Yeni harita ▶</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+<script src="game.js"></script>
+
+<script>
+  // sayfa adını tekleştir: /index.html ile / aynı satırda toplansın
+  window.goatcounter = {path: function(p){ return p.replace(/index\.html$/, "") || "/"; }};
+</script>
+<script data-goatcounter="https://egemenenes.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
