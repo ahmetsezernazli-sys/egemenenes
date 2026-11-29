@@ -842,11 +842,16 @@ Oyunlar/
 │   ├── style.css
 │   └── game.js         ← verlet saç telleri, kes/tara/su/fön/iksir/boya/bigudi/jöle,
 │                         süsler, 8 müşteri istekleri, fotoğraf albümü
-└── kaykay-ustasi/      ← Kaykay Ustası (Enes): fizikli kaykay ve numaralar
+├── kaykay-ustasi/      ← Kaykay Ustası (Enes): fizikli kaykay ve numaralar
+│   ├── index.html
+│   ├── style.css
+│   └── game.js         ← zemin/ray fiziği, ollie/kickflip/heelflip/grab/takla kombo,
+│                         12 pist (bot ile hedef+harf ayarı), garaj
+└── kurtarma-helikopteri/← Kurtarma Helikopteri (İkisi): pilot + vinççi ortak görev
     ├── index.html
     ├── style.css
-    └── game.js         ← zemin/ray fiziği, ollie/kickflip/heelflip/grab/takla kombo,
-                          12 pist (bot ile hedef+harf ayarı), garaj
+    └── game.js         ← helikopter + verlet ip/sepet, kurtarma, su alıp yangın söndürme,
+                          rüzgâr, tekne, 12 görev (bot ile süre hedefi), çoklu dokunuş
 ```
 
 ## Bilgisayarda oynamak
