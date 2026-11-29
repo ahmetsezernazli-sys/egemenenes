@@ -807,11 +807,16 @@ Oyunlar/
 │   ├── style.css
 │   └── game.js         ← XPBD fizik (kiriş gerilimi, kırılma), yol/tahta/çelik/halat, araç-yol teması, 12 bölüm (ayak, kule, eğim),
 │                         bütçeye göre yıldız, tasarım kaydı; __ku.warren + run ile referans köprüler (bütçeler ≈ ref×1.3)
-└── pati-arenasi/       ← Platform dövüşü (İkisi birlikte)
+├── pati-arenasi/       ← Platform dövüşü (İkisi birlikte)
+│   ├── index.html
+│   ├── style.css
+│   └── game.js         ← 4 karakter (özel + yay zıplaması), yüzde/fırlatma, 3 arena (hareketli platform), eşyalar (elma/yıldız/yastık/balon),
+│                         düello/takım (2v2 CPU)/turnuva (taç), CPU 3 seviye, kolay: güvenlik balonu + az fırlatma; __pa.sim
+└── sihirli-konak/      ← Ailece kaçış / tıkla-keşfet (Tüm aile)
     ├── index.html
     ├── style.css
-    └── game.js         ← 4 karakter (özel + yay zıplaması), yüzde/fırlatma, 3 arena (hareketli platform), eşyalar (elma/yıldız/yastık/balon),
-                          düello/takım (2v2 CPU)/turnuva (taç), CPU 3 seviye, kolay: güvenlik balonu + az fırlatma; __pa.sim
+    └── game.js         ← 3 oda (kütüphane/sera/gözlemevi), 9 bulmaca yakın planı + eşya kullanımı, adım adım 2 seviyeli ipucu,
+                          ipucu sayısına göre yıldız, oda durumu kaydı, TTS; __sk ile uçtan uca otomatik çözüm testi
 ```
 
 ## Bilgisayarda oynamak

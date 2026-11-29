@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sihirli Konak · Egemen ve Enes'in Oyunları</title>
+  <meta name="description" content="Ailece kaçış oyunu: dedenin sihirli konağında kedi Pamuk kayboldu! Kütüphane, sera ve gözlemevinde ipuçlarını bul, eşyaları kullan, bulmacaları birlikte çöz. Saat, renk kilidi, şifreli kasa, tohum deseni, kuş şarkısı, takımyıldız, aynalar ve kayan resim. Sesli anlatım ve ipucu sistemi.">
+  <meta name="theme-color" content="#5A3A8A">
+  <meta property="og:title" content="Sihirli Konak">
+  <meta property="og:description" content="Ailece kaçış oyunu: kedi Pamuk'u bulun!">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Egemen ve Enes'in Oyunları">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%235A3A8A'/%3E%3Ccircle cx='6' cy='8' r='3' fill='none' stroke='%23F2C94C' stroke-width='1.6'/%3E%3Cpath d='M9 8h5M12 8v2.5M14 8v2' stroke='%23F2C94C' stroke-width='1.6'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="bar">
+    <a class="back" href="../index.html" aria-label="Oyunlara dön">← <span class="back-tx">Oyunlar</span></a>
+    <h1 class="title">Sihirli Konak</h1>
+    <div class="bar-actions">
+      <button class="icon-btn" id="mute" type="button" aria-label="Sesi kapat" aria-pressed="false">♪</button>
+      <button class="icon-btn" id="menuBtn" type="button" aria-label="Bölümler">☰</button>
+    </div>
+  </header>
+  <main class="screen" id="screen">
+    <div class="stage" id="stage">
+      <canvas id="cv" width="960" height="600" aria-label="Sihirli konak"></canvas>
+      <div class="card" id="card" hidden><div class="cin" id="cin"></div></div>
+    </div>
+  </main>
+</div>
+<div class="overlay" id="setup">
+  <div class="logo"><h2>Sihirli Konak</h2><p>Ailece kaçış oyunu</p></div>
+  <div class="box"><div class="chapters" id="chapters"></div></div>
+  <p class="hint">Her yere dokunun, eşyaları toplayın. Bir eşyayı kullanmak için önce aşağıdaki çantadan seçin, sonra kullanmak istediğiniz yere dokunun. Takılırsanız 💡 ipucu var!</p>
+</div>
+<script src="game.js"></script>
+
+<script>
+  // sayfa adını tekleştir: /index.html ile / aynı satırda toplansın
+  window.goatcounter = {path: function(p){ return p.replace(/index\.html$/, "") || "/"; }};
+</script>
+<script data-goatcounter="https://egemenenes.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
