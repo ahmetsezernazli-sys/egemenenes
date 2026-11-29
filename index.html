@@ -38,6 +38,8 @@
     .cover{aspect-ratio:16/9;display:grid;place-items:center;position:relative;overflow:hidden;
       background:radial-gradient(ellipse 60% 70% at 50% 40%, rgba(217,164,65,.18), transparent 70%), #0B1C1F}
     .cover svg{width:34%;height:auto}
+    .cover-kno{background:#5EAE48}
+    .cover-kno svg{width:100%;height:100%}
     .cover-fbu{background:#232B34}
     .cover-fbu svg{width:100%;height:100%}
     .cover-mpl{background:#9EDBFA}
@@ -449,7 +451,7 @@
   <nav class="groups" aria-label="Oyun grupları">
     <a class="gchip g-egemen" href="#egemen"><i aria-hidden="true"></i>Egemen için <b>44</b></a>
     <a class="gchip g-enes" href="#enes"><i aria-hidden="true"></i>Enes için <b>45</b></a>
-    <a class="gchip g-ikisi" href="#ikisi"><i aria-hidden="true"></i>İkisi birlikte <b>43</b></a>
+    <a class="gchip g-ikisi" href="#ikisi"><i aria-hidden="true"></i>İkisi birlikte <b>44</b></a>
     <a class="gchip g-aile" href="#aile"><i aria-hidden="true"></i>Tüm aile <b>43</b></a>
     <a class="gchip g-ders" href="ders/index.html">📚 Çalışma Köşesi</a>
   </nav>
@@ -1490,8 +1492,7 @@
       <div class="grid" id="grid-enes">
 <!-- enes:yeni oyun buraya, en üste -->
         <a class="game" href="fabrika-ustasi/index.html">
-          <div class="cover is-new cover-fbu" aria-hidden="true">
-            <span class="new">Yeni</span>
+          <div class="cover cover-fbu" aria-hidden="true">
             <svg viewBox="0 0 164 102" fill="none" preserveAspectRatio="none">
               <rect width="164" height="102" fill="#232B34"/>
               <g fill="#2C343E"><rect x="8" y="10" width="148" height="84"/></g>
@@ -2449,9 +2450,29 @@
     </section>
 
     <section class="group g-ikisi" id="ikisi" aria-labelledby="h-ikisi">
-      <div class="group-head"><h2 id="h-ikisi"><i aria-hidden="true"></i>İkisi birlikte</h2><p>İki kişi aynı cihazda · küçüğe yardım ayarları var · 43 oyun</p></div>
+      <div class="group-head"><h2 id="h-ikisi"><i aria-hidden="true"></i>İkisi birlikte</h2><p>İki kişi aynı cihazda · küçüğe yardım ayarları var · 44 oyun</p></div>
       <div class="grid" id="grid-ikisi">
 <!-- ikisi:yeni oyun buraya, en üste -->
+        <a class="game" href="kano-macerasi/index.html">
+          <div class="cover is-new cover-kno" aria-hidden="true">
+            <span class="new">Yeni</span>
+            <svg viewBox="0 0 164 102" fill="none" preserveAspectRatio="none">
+              <rect width="164" height="102" fill="#5EAE48"/>
+              <path d="M52 0q-18 26 4 52t-6 50h70q22-26 0-50t8-52z" fill="#3AA8D8" stroke="#E8D8A0" stroke-width="2.5"/>
+              <path d="M70 14l2 6M92 30l2 6M64 60l2 6M96 78l2 6" stroke="rgba(255,255,255,.6)" stroke-width="2"/>
+              <g fill="#3E8E3A"><circle cx="18" cy="20" r="10"/><circle cx="30" cy="70" r="12"/><circle cx="148" cy="30" r="11"/><circle cx="140" cy="82" r="9"/></g>
+              <circle cx="104" cy="22" r="7" fill="#8A8478" stroke="#2A2030" stroke-width=".8"/>
+              <g transform="translate(82 56) rotate(12)" stroke="#2A2030" stroke-width=".9"><path d="M0-22q10 12 8 30-4 14-8 14t-8-14q-2-18 8-30z" fill="#E8703A"/><ellipse cx="0" cy="2" rx="5" ry="15" fill="#8A4A20"/><circle cx="0" cy="-9" r="4.5" fill="#E8463F"/><circle cx="0" cy="11" r="4.5" fill="#2E86DE"/><path d="M-16-12l18 4M16 9l-18-4" stroke="#8A5A30" stroke-width="1.5"/></g>
+              <g transform="translate(118 64)"><ellipse cx="0" cy="1" rx="5" ry="3.5" fill="#FFE066"/><circle cx="3" cy="-3" r="3" fill="#FFE066"/><path d="M5-3l3 1-3 1z" fill="#F2803A"/></g>
+              <circle cx="66" cy="38" r="4" fill="#F2C230" stroke="#B08A10"/><circle cx="96" cy="90" r="4" fill="#F2C230" stroke="#B08A10"/>
+            </svg>
+          </div>
+          <div class="info">
+            <h3>Kano Macerası</h3>
+            <p>İki kişilik kano: biri solda, biri sağda kürek çeker! Sol kürek kanoyu sağa, sağ kürek sola çevirir, birlikte çekince dümdüz gidersiniz. Kıvrımlı nehirlerde kayalardan, kütüklerden, girdaplardan ve buz kütlelerinden geçin, ördek yavrularını kurtarın. 9 bölüm, bilgisayar arkadaş, kolay mod.</p>
+            <div class="tags"><span>İkisi birlikte</span><span>Ortak kürek</span><span>9 bölüm</span></div>
+          </div>
+        </a>
         <a class="game" href="pati-arenasi/index.html">
           <div class="cover cover-par" aria-hidden="true">
             <svg viewBox="0 0 164 102" fill="none" preserveAspectRatio="none">

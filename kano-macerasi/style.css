@@ -1,0 +1,26 @@
+:root{--fun:"Fredoka","Rubik",system-ui,sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+html,body{margin:0;background:#2E9AC8}
+body{color:#fff;font:600 16px/1.35 var(--fun);padding:6px 8px 8px;-webkit-tap-highlight-color:transparent;overscroll-behavior:none;min-height:100dvh;
+  background:radial-gradient(120% 90% at 50% 0%,#8ADCF8 0%,#1E6A98 75%);user-select:none;-webkit-user-select:none}
+.app{max-width:1280px;margin-inline:auto;height:calc(100dvh - 14px);min-height:300px;display:grid;grid-template-rows:auto 1fr;gap:6px}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:40px}
+.back{color:#1E4A6A;text-decoration:none;font-weight:700;font-size:15px;white-space:nowrap;background:rgba(255,255,255,.8);padding:5px 10px;border-radius:12px}
+.title{margin:0;font:700 clamp(1.2rem,3.4vw,1.9rem) var(--fun);color:#fff;text-shadow:0 3px 0 #1E5A88,0 0 14px rgba(0,0,0,.2)}
+.bar-actions{display:flex;gap:6px}
+.icon-btn{width:40px;height:40px;border-radius:12px;border:2px solid #fff;background:#E8703A;color:#fff;font:700 16px var(--fun);cursor:pointer;box-shadow:0 3px 0 #A8481A}
+.icon-btn[aria-pressed="true"]{opacity:.5}
+.screen{position:relative;min-height:0;display:grid;place-items:center}
+.stage{position:relative;width:960px;height:600px;border-radius:14px;overflow:hidden;box-shadow:0 0 0 4px #FFF6DE,0 14px 34px rgba(0,0,0,.3);background:#3AA8D8}
+#cv{display:block;width:100%;height:100%;touch-action:none}
+.tpads{position:fixed;inset:0;pointer-events:none;z-index:5}
+.tpads[hidden]{display:none}
+.pad{position:absolute;bottom:12px;width:min(26vmin,130px);height:min(26vmin,130px);border-radius:50%;border:4px solid #fff;color:#fff;font:700 min(9vmin,40px) var(--fun);pointer-events:auto;touch-action:none;box-shadow:0 6px 0 rgba(0,0,0,.3);display:grid;place-content:center;line-height:1;padding:0}
+.pad span{font-size:min(4vmin,17px)}
+.pad.p0{left:12px;background:rgba(232,70,63,.92)}.pad.p1{right:12px;background:rgba(46,134,222,.92)}
+.pad.on{transform:translateY(4px) scale(.95);box-shadow:0 2px 0 rgba(0,0,0,.3)}
+@media (hover:hover) and (pointer:fine){.tpads{display:none!important}}
+@media (pointer:coarse){.screen{padding:0 calc(min(26vmin,130px) + 16px)}}
+:focus-visible{outline:3px solid #FFD23F;outline-offset:2px}
+@media (max-width:620px){.back-tx{display:none}}
+@media (max-height:460px){.bar{min-height:30px}.icon-btn{width:32px;height:32px;font-size:14px}.back{padding:3px 8px}.title{font-size:1.1rem}body{padding:3px 6px 4px}.app{gap:3px;height:calc(100dvh - 7px)}}

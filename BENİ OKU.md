@@ -822,11 +822,16 @@ Oyunlar/
 │   ├── style.css
 │   └── game.js         ← Parmakla irtifa, paraşütlü paket bırakma (iniş tahmini gölgesi, kolay modda hedefe çekme), 4 bölge × 3 uçuş,
 │                         balonlar, kuşlar, hangar (renk/model yıldızla açılır), harita, kayıt; __mp.auto ile otomatik pilot testi
-└── fabrika-ustasi/     ← Fabrika otomasyon bulmacası (Enes)
+├── fabrika-ustasi/     ← Fabrika otomasyon bulmacası (Enes)
+│   ├── index.html
+│   ├── style.css
+│   └── game.js         ← 12×8 ızgara, kaynak/teslim, bant (sürükleyerek), boya (renk karışımı), pres, ayırıcı, filtre; tik tabanlı simülasyon,
+│                         15 bölüm, makine sayısına göre yıldız (PAR = BFS referans hatları), tasarım kaydı; __fu.route + sim ile doğrulandı
+└── kano-macerasi/      ← Ortak kano, tek tuşlu kürek (İkisi birlikte)
     ├── index.html
     ├── style.css
-    └── game.js         ← 12×8 ızgara, kaynak/teslim, bant (sürükleyerek), boya (renk karışımı), pres, ayırıcı, filtre; tik tabanlı simülasyon,
-                          15 bölüm, makine sayısına göre yıldız (PAR = BFS referans hatları), tasarım kaydı; __fu.route + sim ile doğrulandı
+    └── game.js         ← Sol/sağ kürek tork + ileri itki, akıntı alanı, omurga sürtünmesi, kaya/kütük/girdap/buz, ördek kurtarma, altın,
+                          3 nehir × 3 bölüm, CPU kürekçi, kolay (geniş nehir + düzeltme), sıkışma dalgası; __km.auto ile 36/36 bitirme testi
 ```
 
 ## Bilgisayarda oynamak
