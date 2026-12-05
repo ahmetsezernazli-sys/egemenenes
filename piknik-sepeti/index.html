@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Piknik Sepeti · Egemen ve Enes'in Oyunları</title>
+  <meta name="description" content="Ailece kart seçme oyunu: herkes elinden bir yiyecek kartını gizlice seçer, kartlar aynı anda açılır, eller yandakine geçer. Sandviç çifti, çilek üçlüsü, simit yarışı, limonatalı köfte, karpuz dilimleri ve dondurma! 3 tur, 2-4 oyuncu, bilgisayar rakipler.">
+  <meta name="theme-color" content="#D8503A">
+  <meta property="og:title" content="Piknik Sepeti">
+  <meta property="og:description" content="Seç, aç, elini yanındakine ver!">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Egemen ve Enes'in Oyunları">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23D8503A'/%3E%3Cpath d='M3 7h10l-1.5 6h-7z' fill='%23E8B060'/%3E%3Cpath d='M5 7a3 3 0 0 1 6 0' stroke='%23fff' stroke-width='1.2' fill='none'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="bar">
+    <a class="back" href="../index.html" aria-label="Oyunlara dön">← <span class="back-tx">Oyunlar</span></a>
+    <h1 class="title">Piknik Sepeti</h1>
+    <div class="bar-actions">
+      <button class="icon-btn" id="mute" type="button" aria-label="Sesi kapat" aria-pressed="false">♪</button>
+      <button class="icon-btn" id="helpBtn" type="button" aria-label="Kurallar">?</button>
+      <button class="icon-btn" id="menuBtn" type="button" aria-label="Yeni oyun">☰</button>
+    </div>
+  </header>
+  <main class="screen" id="screen">
+    <div class="stage" id="stage">
+      <canvas id="cv" width="960" height="600" aria-label="Piknik örtüsü"></canvas>
+
+      <div class="ov" id="setup" hidden>
+        <div class="card">
+          <h2>🧺 Piknik Sepeti</h2>
+          <p class="sub">Kim oynuyor? Her oyuncu insan ya da bilgisayar olabilir.</p>
+          <div class="seats" id="seats"></div>
+          <div class="opts">
+            <div class="opt"><span>Puan ipuçları</span>
+              <div class="seg" data-k="hints"><button type="button" data-v="1">Göster</button><button type="button" data-v="0">Gizle</button></div></div>
+            <div class="opt"><span>Kartları gizle (sıra değişirken)</span>
+              <div class="seg" data-k="hide"><button type="button" data-v="1">Evet</button><button type="button" data-v="0">Hayır</button></div></div>
+          </div>
+          <div class="acts">
+            <button class="big ghost" id="contBtn" type="button" hidden>Kaldığın yerden devam</button>
+            <button class="big" id="startBtn" type="button">Başla ▶</button>
+          </div>
+          <p class="wins" id="wins"></p>
+        </div>
+      </div>
+
+      <div class="ov" id="help" hidden>
+        <div class="card help">
+          <h2>Nasıl oynanır?</h2>
+          <ol>
+            <li>Herkes elinden <b>bir kart seçer</b>. Herkes seçince kartlar açılır ve önüne konur.</li>
+            <li>Sonra eller <b>yandakine geçer</b>. Eller bitince tur biter, puanlar sayılır. <b>3 tur</b> oynanır.</li>
+            <li>🥪 <b>Sandviç</b>: 2 tane = 5 puan. 🍓 <b>Çilek</b>: 3 tane = 10 puan.</li>
+            <li>🥯 <b>Simit</b>: en çok simidi olan 6, ikinci olan 3 puan alır.</li>
+            <li>🍢 <b>Köfte</b>: üstündeki sayı kadar puan. Önce 🍋 <b>limonata</b> aldıysan sonraki köfte <b>3 katı</b>!</li>
+            <li>🍉 <b>Karpuz</b>: 1, 3, 6, 10, 15… çoğaldıkça artar.</li>
+            <li>🍦 <b>Dondurma</b> oyun sonuna kadar saklanır: en çok olana +6, en aza −6.</li>
+          </ol>
+          <div class="acts"><button class="big" id="helpOk" type="button">Anladım</button></div>
+        </div>
+      </div>
+
+      <div class="ov" id="over" hidden>
+        <div class="card">
+          <h2 id="overT">🏆</h2>
+          <p class="sub" id="overS"></p>
+          <div class="stats" id="overStats"></div>
+          <div class="acts">
+            <button class="big ghost" id="setupBtn" type="button">Ayarlar</button>
+            <button class="big" id="againBtn" type="button">Yeni oyun ▶</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+<script src="game.js"></script>
+
+<script>
+  // sayfa adını tekleştir: /index.html ile / aynı satırda toplansın
+  window.goatcounter = {path: function(p){ return p.replace(/index\.html$/, "") || "/"; }};
+</script>
+<script data-goatcounter="https://egemenenes.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

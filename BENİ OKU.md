@@ -867,11 +867,16 @@ Oyunlar/
 │   ├── style.css
 │   └── game.js         ← ağaç ray ağı üretimi, bezier raylar, otomatik makas, 3 can,
 │                         18 bölüm + sonsuz mod, bot ile çözülebilirlik/tepki süresi testi
-└── hayalet-avcilari/   ← Hayalet Avcıları (İkisi): fener + süpürge ortak av
+├── hayalet-avcilari/   ← Hayalet Avcıları (İkisi): fener + süpürge ortak av
+│   ├── index.html
+│   ├── style.css
+│   └── game.js         ← karanlık katmanı + fener konisi, dondur/çek, utangaç/hızlı/dev hayalet,
+│                         12 bölüm, tek kişide bilgisayar süpürgeci (köşe dolaşan yol bulma)
+└── piknik-sepeti/      ← Piknik Sepeti (Tüm aile): kart seçme (draft)
     ├── index.html
     ├── style.css
-    └── game.js         ← karanlık katmanı + fener konisi, dondur/çek, utangaç/hızlı/dev hayalet,
-                          12 bölüm, tek kişide bilgisayar süpürgeci (köşe dolaşan yol bulma)
+    └── game.js         ← eş zamanlı gizli seçim + el geçirme, 7 yiyecek puan kuralı,
+                          sıra değişiminde gizleme ekranı, canlı ipuçları, kolay/usta robot, kayıt
 ```
 
 ## Bilgisayarda oynamak
