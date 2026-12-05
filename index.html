@@ -38,6 +38,8 @@
     .cover{aspect-ratio:16/9;display:grid;place-items:center;position:relative;overflow:hidden;
       background:radial-gradient(ellipse 60% 70% at 50% 40%, rgba(217,164,65,.18), transparent 70%), #0B1C1F}
     .cover svg{width:34%;height:auto}
+    .cover-hav{background:#2A2238}
+    .cover-hav svg{width:100%;height:100%}
     .cover-mku{background:#8ACB5A}
     .cover-mku svg{width:100%;height:100%}
     .cover-tsh{background:#BDE6F8}
@@ -465,7 +467,7 @@
   <nav class="groups" aria-label="Oyun grupları">
     <a class="gchip g-egemen" href="#egemen"><i aria-hidden="true"></i>Egemen için <b>46</b></a>
     <a class="gchip g-enes" href="#enes"><i aria-hidden="true"></i>Enes için <b>47</b></a>
-    <a class="gchip g-ikisi" href="#ikisi"><i aria-hidden="true"></i>İkisi birlikte <b>45</b></a>
+    <a class="gchip g-ikisi" href="#ikisi"><i aria-hidden="true"></i>İkisi birlikte <b>46</b></a>
     <a class="gchip g-aile" href="#aile"><i aria-hidden="true"></i>Tüm aile <b>45</b></a>
     <a class="gchip g-ders" href="ders/index.html">📚 Çalışma Köşesi</a>
   </nav>
@@ -1563,8 +1565,7 @@
       <div class="grid" id="grid-enes">
 <!-- enes:yeni oyun buraya, en üste -->
         <a class="game" href="makas-ustasi/index.html">
-          <div class="cover is-new cover-mku" aria-hidden="true">
-            <span class="new">Yeni</span>
+          <div class="cover cover-mku" aria-hidden="true">
             <svg viewBox="0 0 164 102" fill="none" preserveAspectRatio="none">
               <rect width="164" height="102" fill="#8ACB5A"/>
               <g stroke="#B8A890" stroke-width="9" stroke-linecap="round"><path d="M20 52H50C80 52 80 24 110 24H150"/><path d="M50 52C80 52 80 80 110 80H150"/><path d="M110 80C125 80 128 64 150 62"/></g>
@@ -2576,9 +2577,39 @@
     </section>
 
     <section class="group g-ikisi" id="ikisi" aria-labelledby="h-ikisi">
-      <div class="group-head"><h2 id="h-ikisi"><i aria-hidden="true"></i>İkisi birlikte</h2><p>İki kişi aynı cihazda · küçüğe yardım ayarları var · 45 oyun</p></div>
+      <div class="group-head"><h2 id="h-ikisi"><i aria-hidden="true"></i>İkisi birlikte</h2><p>İki kişi aynı cihazda · küçüğe yardım ayarları var · 46 oyun</p></div>
       <div class="grid" id="grid-ikisi">
 <!-- ikisi:yeni oyun buraya, en üste -->
+        <a class="game" href="hayalet-avcilari/index.html">
+          <div class="cover is-new cover-hav" aria-hidden="true">
+            <span class="new">Yeni</span>
+            <svg viewBox="0 0 164 102" fill="none" preserveAspectRatio="none">
+              <rect width="164" height="102" fill="#2A2238"/>
+              <rect x="0" y="0" width="164" height="18" fill="#1E1830"/>
+              <rect x="30" y="4" width="22" height="11" fill="#1A2448" stroke="#8A6A4A"/><circle cx="46" cy="8" r="2.4" fill="#F4F0C8"/>
+              <rect x="112" y="4" width="22" height="11" fill="#1A2448" stroke="#8A6A4A"/>
+              <rect x="0" y="18" width="164" height="84" fill="#4A3A30"/>
+              <g stroke="#3A2E26" stroke-width="1"><path d="M0 34H164M0 50H164M0 66H164M0 82H164"/></g>
+              <path d="M40 76L150 36V96Z" fill="rgba(255,240,160,.35)"/>
+              <rect x="0" y="18" width="164" height="84" fill="rgba(8,6,24,.45)"/>
+              <path d="M40 76L150 40V96Z" fill="rgba(255,240,160,.28)"/>
+              <g transform="translate(112 62)">
+                <path d="M-14 0A14 14 0 0 1 14 0V16L10 13L6 17L2 13L-2 17L-6 13L-10 17L-14 14Z" fill="#FFF6B0"/>
+                <path d="M-8 -3L-4 1M-4 -3L-8 1M4 -3L8 1M8 -3L4 1" stroke="#2A1A30" stroke-width="1.8"/><ellipse cx="0" cy="7" rx="2.4" ry="3" fill="#2A1A30"/>
+                <path d="M-10 -20l1.6 3.2 3.4.4-2.5 2.3.7 3.4-3.2-1.7-3 1.7.6-3.4-2.5-2.3 3.4-.4z" fill="#FFD23F"/>
+              </g>
+              <g transform="translate(66 40)" opacity=".35"><path d="M-10 0A10 10 0 0 1 10 0V12L6 10L2 13L-2 10L-6 13L-10 10Z" fill="#F4F4FF"/></g>
+              <g transform="translate(34 78)"><rect x="-6" y="-2" width="12" height="11" rx="3" fill="#F2C230"/><circle cy="-7" r="5" fill="#F2C6A0"/><path d="M-5.3 -8A5.3 5.3 0 0 1 5.3 -8Z" fill="#F2C230"/><rect x="5" y="0" width="8" height="4" rx="1" fill="#4A4A5A"/></g>
+              <g transform="translate(70 88)"><rect x="-9" y="-3" width="6" height="10" rx="2" fill="#5A6A7A"/><rect x="-6" y="-2" width="12" height="11" rx="3" fill="#3DAE5A"/><circle cy="-7" r="5" fill="#F2C6A0"/><path d="M-5.3 -8A5.3 5.3 0 0 1 5.3 -8Z" fill="#3A2A20"/><path d="M5 2Q12 4 16 -2" stroke="#5A6A7A" stroke-width="2.4"/><path d="M15 -5L22 -9V4L15 1Z" fill="#7A8A9A"/></g>
+              <g stroke="rgba(160,255,160,.6)" stroke-width="1.2"><path d="M86 72A14 14 0 0 1 92 64M92 76A20 20 0 0 1 100 64"/></g>
+            </svg>
+          </div>
+          <div class="info">
+            <h3>Hayalet Avcıları</h3>
+            <p>İki kişilik hayalet avı! Karanlık konakta biri fenerle hayaletleri dondurur, diğeri sırtındaki süpürgeyle donmuş hayaleti çeker. Hızlı ve fenerden kaçan utangaç hayaletler, her katın sonunda dev boss. Bodrum, salon, çatı katı: 12 bölüm. Kaybetmek yok; tek kişi oynanırsa süpürgeyi bilgisayar kullanır.</p>
+            <div class="tags"><span>İkisi birlikte</span><span>Ortak görev</span><span>12 bölüm</span></div>
+          </div>
+        </a>
         <a class="game" href="kurtarma-helikopteri/index.html">
           <div class="cover cover-khp" aria-hidden="true">
             <svg viewBox="0 0 164 102" fill="none" preserveAspectRatio="none">
