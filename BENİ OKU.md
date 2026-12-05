@@ -882,11 +882,16 @@ Oyunlar/
 │   ├── style.css
 │   └── game.js         ← 7 alet (5 binilen + balon/pamuk şeker mini oyunu), hayvan ziyaretçi sırası,
 │                         bilet ekonomisi, gece ışıkları + havai fişek, sürükleyerek kaydırma, kayıt
-└── derin-olta/         ← Derin Olta (Enes): geliştirmeli balık avı
+├── derin-olta/         ← Derin Olta (Enes): geliştirmeli balık avı
+│   ├── index.html
+│   ├── style.css
+│   └── game.js         ← iniş/çıkış olta, 5 derinlik 20 tür + 2 tehlike, fener karanlık katmanı,
+│                         dükkân 5 geliştirme, günlük, Altın Leviathan (bot ile ~40-60 dalış ayarı)
+└── ray-ekibi/          ← Ray Ekibi (İkisi birlikte): trenin önüne ortak ray döşeme
     ├── index.html
     ├── style.css
-    └── game.js         ← iniş/çıkış olta, 5 derinlik 20 tür + 2 tehlike, fener karanlık katmanı,
-                          dükkân 5 geliştirme, günlük, Altın Leviathan (bot ile ~40-60 dalış ayarı)
+    └── game.js         ← kaynak topla, depo/atölye vagonu, ray döşe, köprü, kristal,
+                          garaj geliştirmeleri, Rahat mod, yardımcı robot; test kancası __re
 ```
 
 ## Bilgisayarda oynamak
