@@ -857,11 +857,16 @@ Oyunlar/
 │   ├── style.css
 │   └── game.js         ← yığın taşıma, etap biletleri, yaprak/çamur, büyük tahmin,
 │                         kesin etap olasılığı + Monte Carlo, kolay/usta robot, kayıt
-└── temiz-sehir/        ← Temiz Şehir (Egemen): geri dönüşüm kamyonu
+├── temiz-sehir/        ← Temiz Şehir (Egemen): geri dönüşüm kamyonu
+│   ├── index.html
+│   ├── style.css
+│   └── game.js         ← sürüş + kutu boşaltma, çöp toplama, bantta 4 renkli ayırma,
+│                         sesli ipucu, şehre süs yerleştirme, 8 tur
+└── makas-ustasi/       ← Makas Ustası (Enes): demiryolu makas refleks bulmacası
     ├── index.html
     ├── style.css
-    └── game.js         ← sürüş + kutu boşaltma, çöp toplama, bantta 4 renkli ayırma,
-                          sesli ipucu, şehre süs yerleştirme, 8 tur
+    └── game.js         ← ağaç ray ağı üretimi, bezier raylar, otomatik makas, 3 can,
+                          18 bölüm + sonsuz mod, bot ile çözülebilirlik/tepki süresi testi
 ```
 
 ## Bilgisayarda oynamak
