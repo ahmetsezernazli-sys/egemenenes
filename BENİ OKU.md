@@ -872,11 +872,16 @@ Oyunlar/
 │   ├── style.css
 │   └── game.js         ← karanlık katmanı + fener konisi, dondur/çek, utangaç/hızlı/dev hayalet,
 │                         12 bölüm, tek kişide bilgisayar süpürgeci (köşe dolaşan yol bulma)
-└── piknik-sepeti/      ← Piknik Sepeti (Tüm aile): kart seçme (draft)
+├── piknik-sepeti/      ← Piknik Sepeti (Tüm aile): kart seçme (draft)
+│   ├── index.html
+│   ├── style.css
+│   └── game.js         ← eş zamanlı gizli seçim + el geçirme, 7 yiyecek puan kuralı,
+│                         sıra değişiminde gizleme ekranı, canlı ipuçları, kolay/usta robot, kayıt
+└── minik-lunapark/     ← Minik Lunapark (Egemen): lunapark kurma
     ├── index.html
     ├── style.css
-    └── game.js         ← eş zamanlı gizli seçim + el geçirme, 7 yiyecek puan kuralı,
-                          sıra değişiminde gizleme ekranı, canlı ipuçları, kolay/usta robot, kayıt
+    └── game.js         ← 7 alet (5 binilen + balon/pamuk şeker mini oyunu), hayvan ziyaretçi sırası,
+                          bilet ekonomisi, gece ışıkları + havai fişek, sürükleyerek kaydırma, kayıt
 ```
 
 ## Bilgisayarda oynamak
