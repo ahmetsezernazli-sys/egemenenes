@@ -877,11 +877,16 @@ Oyunlar/
 │   ├── style.css
 │   └── game.js         ← eş zamanlı gizli seçim + el geçirme, 7 yiyecek puan kuralı,
 │                         sıra değişiminde gizleme ekranı, canlı ipuçları, kolay/usta robot, kayıt
-└── minik-lunapark/     ← Minik Lunapark (Egemen): lunapark kurma
+├── minik-lunapark/     ← Minik Lunapark (Egemen): lunapark kurma
+│   ├── index.html
+│   ├── style.css
+│   └── game.js         ← 7 alet (5 binilen + balon/pamuk şeker mini oyunu), hayvan ziyaretçi sırası,
+│                         bilet ekonomisi, gece ışıkları + havai fişek, sürükleyerek kaydırma, kayıt
+└── derin-olta/         ← Derin Olta (Enes): geliştirmeli balık avı
     ├── index.html
     ├── style.css
-    └── game.js         ← 7 alet (5 binilen + balon/pamuk şeker mini oyunu), hayvan ziyaretçi sırası,
-                          bilet ekonomisi, gece ışıkları + havai fişek, sürükleyerek kaydırma, kayıt
+    └── game.js         ← iniş/çıkış olta, 5 derinlik 20 tür + 2 tehlike, fener karanlık katmanı,
+                          dükkân 5 geliştirme, günlük, Altın Leviathan (bot ile ~40-60 dalış ayarı)
 ```
 
 ## Bilgisayarda oynamak
