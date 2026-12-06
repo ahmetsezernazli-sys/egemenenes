@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>İz Peşinde · Egemen ve Enes'in Oyunları</title>
+  <meta name="description" content="Ailece dedektiflik: hırsız haritada görünmeden kaçıyor! Ayak izlerini bulun, olabileceği yerleri daraltın, güneş doğmadan köşeye sıkıştırın. 6 dedektif, 6 hırsız, 4 harita, 12 dosya. İsterseniz içinizden biri hırsız olsun. Küçüklere yardım, boş koltuklara robot.">
+  <meta name="theme-color" content="#241E4A">
+  <meta property="og:title" content="İz Peşinde">
+  <meta property="og:description" content="Güneş doğmadan hırsızı bul!">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Egemen ve Enes'in Oyunları">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23241E4A'/%3E%3Cpath d='M10 10L14 14' stroke='%23A8754A' stroke-width='2.4' stroke-linecap='round'/%3E%3Ccircle cx='7' cy='7' r='4.4' fill='%23CDEBFA' stroke='%23FFD23F' stroke-width='1.6'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="bar">
+    <a class="back" href="../index.html" aria-label="Oyunlara dön">← <span class="back-tx">Oyunlar</span></a>
+    <h1 class="title">İz Peşinde</h1>
+    <div class="bar-actions">
+      <button class="icon-btn" id="mute" type="button" aria-label="Sesi kapat" aria-pressed="false">♪</button>
+      <button class="icon-btn" id="helpBtn" type="button" aria-label="Kurallar">?</button>
+      <button class="icon-btn" id="menuBtn" type="button" aria-label="Menü">☰</button>
+    </div>
+  </header>
+  <main class="screen" id="screen">
+    <div class="stage" id="stage">
+      <canvas id="cv" width="960" height="600" aria-label="Dedektif haritası"></canvas>
+    </div>
+  </main>
+</div>
+<script src="kural.js"></script>
+<script src="cizim.js"></script>
+<script src="game.js"></script>
+
+<script>
+  // sayfa adını tekleştir: /index.html ile / aynı satırda toplansın
+  window.goatcounter = {path: function(p){ return p.replace(/index\.html$/, "") || "/"; }};
+</script>
+<script data-goatcounter="https://egemenenes.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

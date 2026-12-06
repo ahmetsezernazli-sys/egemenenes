@@ -907,11 +907,16 @@ Oyunlar/
 │   ├── style.css
 │   └── game.js         ← kulüp, kadro, transfer, lig, kupa, sezon; kayıt "teknik-direktor", test: __td
 │                         mac.js: canlı maç motoru ve saha çizimi (K ayarları)
-└── zirve-ikilisi/      ← Zirve İkilisi (İkisi birlikte): iple bağlı iki dağcı
+├── zirve-ikilisi/      ← Zirve İkilisi (İkisi birlikte): iple bağlı iki dağcı
+│   ├── index.html
+│   ├── style.css
+│   └── game.js         ← ekranlar, kontroller, harita, kayıt; test kancası __zi
+│                         fizik.js: bölüm parçaları (S, LV) ve ip fiziği; cizim.js: çizimler
+└── iz-pesinde/         ← İz Peşinde (Tüm aile): gizli kaçan hırsızı bulma
     ├── index.html
     ├── style.css
-    └── game.js         ← ekranlar, kontroller, harita, kayıt; test kancası __zi
-                          fizik.js: bölüm parçaları (S, LV) ve ip fiziği; cizim.js: çizimler
+    └── game.js         ← ekranlar, sıra akışı, kayıt; test kancası __iz
+                          kural.js: haritalar, kurallar, yapay zekâ (Worker olarak da çalışır); cizim.js: çizimler
 ```
 
 ## Bilgisayarda oynamak
