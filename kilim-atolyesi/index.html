@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Kilim Atölyesi · Egemen ve Enes'in Oyunları</title>
+  <meta name="description" content="Ailece kilim dokuma oyunu: ortadan desenli bir parça seç, döndür, tezgâhına yerleştir! Satır ve sütun tamamla, aynı deseni büyüt, nazar boncuklarını renklerle çevir, usta görevlerini kap. 2-4 oyuncu, boş koltuklara bilgisayar, küçüklere yardım, biten kilimler duvarda.">
+  <meta name="theme-color" content="#5A2E1E">
+  <meta property="og:title" content="Kilim Atölyesi">
+  <meta property="og:description" content="Parçayı seç, çevir, en güzel kilimi doku!">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Egemen ve Enes'in Oyunları">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23B8322A'/%3E%3Cpath d='M8 2L14 8L8 14L2 8Z' fill='%23F4E2C0'/%3E%3Cpath d='M8 5L11 8L8 11L5 8Z' fill='%23244A8A'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="bar">
+    <a class="back" href="../index.html" aria-label="Oyunlara dön">← <span class="back-tx">Oyunlar</span></a>
+    <h1 class="title">Kilim Atölyesi</h1>
+    <div class="bar-actions">
+      <button class="icon-btn" id="mute" type="button" aria-label="Sesi kapat" aria-pressed="false">♪</button>
+      <button class="icon-btn" id="helpBtn" type="button" aria-label="Kurallar">?</button>
+      <button class="icon-btn" id="menuBtn" type="button" aria-label="Yeni oyun">☰</button>
+    </div>
+  </header>
+  <main class="screen" id="screen">
+    <div class="stage" id="stage">
+      <canvas id="cv" width="960" height="600" aria-label="Kilim tezgâhı"></canvas>
+
+      <div class="ov" id="setup" hidden>
+        <div class="card">
+          <h2>Kilim Atölyesi</h2>
+          <p class="sub">Kim dokuyor? 🐣 Küçük: iyi parça parlar ve kendiliğinden güzel yere gelir.</p>
+          <div class="seats" id="seats"></div>
+          <div class="opts">
+            <div class="opt"><span>Tezgâh</span>
+              <div class="seg" data-k="size"><button type="button" data-v="6">Küçük (8 tur)</button><button type="button" data-v="8">Büyük (12 tur)</button></div></div>
+          </div>
+          <div class="acts">
+            <button class="big ghost" id="wallBtn" type="button">🧶 Kilim Duvarı</button>
+            <button class="big ghost" id="contBtn" type="button" hidden>Devam et</button>
+            <button class="big" id="startBtn" type="button">Başla ▶</button>
+          </div>
+          <p class="wins" id="wins"></p>
+        </div>
+      </div>
+
+      <div class="ov" id="help" hidden>
+        <div class="card help">
+          <h2>Nasıl oynanır?</h2>
+          <ol>
+            <li>Sıran gelince sağdan <b>bir parça seç</b>, sürükle ya da döndür, <b>Doku</b>'ya bas. Parçalar üst üste gelemez.</li>
+            <li><b>Satır ve sütun:</b> tamamen dolan her biri 3 puan.</li>
+            <li><b>Desen:</b> her desenin birbirine değen en büyük grubunda kare başına 1 puan.</li>
+            <li><b>Nazar boncuğu:</b> çevresindeki her farklı desen 2 puan.</li>
+            <li><b>Altın ip ✨:</b> tek karelik parça, her desenin yerine geçer. Kimsenin almadığı parçaya bir altın ip eklenir: alan ipi de kazanır!</li>
+            <li><b>Usta görevleri:</b> ilk yapanlar 7, sonra yapanlar 3 puan. Aynı turda yapanlar da ilk sayılır.</li>
+          </ol>
+          <button class="big" id="helpOk" type="button">Anladım</button>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+<script src="game.js"></script>
+
+<script>
+  // sayfa adını tekleştir: /index.html ile / aynı satırda toplansın
+  window.goatcounter = {path: function(p){ return p.replace(/index\.html$/, "") || "/"; }};
+</script>
+<script data-goatcounter="https://egemenenes.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

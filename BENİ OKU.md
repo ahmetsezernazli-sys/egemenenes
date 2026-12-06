@@ -887,11 +887,16 @@ Oyunlar/
 │   ├── style.css
 │   └── game.js         ← iniş/çıkış olta, 5 derinlik 20 tür + 2 tehlike, fener karanlık katmanı,
 │                         dükkân 5 geliştirme, günlük, Altın Leviathan (bot ile ~40-60 dalış ayarı)
-└── ray-ekibi/          ← Ray Ekibi (İkisi birlikte): trenin önüne ortak ray döşeme
+├── ray-ekibi/          ← Ray Ekibi (İkisi birlikte): trenin önüne ortak ray döşeme
+│   ├── index.html
+│   ├── style.css
+│   └── game.js         ← kaynak topla, depo/atölye vagonu, ray döşe, köprü, kristal,
+│                         garaj geliştirmeleri, Rahat mod, yardımcı robot; test kancası __re
+└── kilim-atolyesi/     ← Kilim Atölyesi (Tüm aile): parça seç, kendi kilimini doku
     ├── index.html
     ├── style.css
-    └── game.js         ← kaynak topla, depo/atölye vagonu, ray döşe, köprü, kristal,
-                          garaj geliştirmeleri, Rahat mod, yardımcı robot; test kancası __re
+    └── game.js         ← 5 desen, nazar boncukları, altın ip, 9 usta görevi (GOALS),
+                          Küçük yardımı, Kolay/Usta robot, Kilim Duvarı; test kancası __kl
 ```
 
 ## Bilgisayarda oynamak
