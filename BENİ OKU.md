@@ -897,11 +897,16 @@ Oyunlar/
 │   ├── style.css
 │   └── game.js         ← 5 desen, nazar boncukları, altın ip, 9 usta görevi (GOALS),
 │                         Küçük yardımı, Kolay/Usta robot, Kilim Duvarı; test kancası __kl
-└── kostebek-komur/     ← Köstebek Kömür (Egemen): toprağı kaz, kardeşleri bul
+├── kostebek-komur/     ← Köstebek Kömür (Egemen): toprağı kaz, kardeşleri bul
+│   ├── index.html
+│   ├── style.css
+│   └── game.js         ← bölümler (LV), diyarlar (Z), kazılan toprak, akan su, yuva eşyaları
+│                         (FURN), şapkalar, hazineler; test kancası __kb
+└── teknik-direktor/    ← Teknik Direktör: futbol menajerliği (Enes)
     ├── index.html
     ├── style.css
-    └── game.js         ← bölümler (LV), diyarlar (Z), kazılan toprak, akan su, yuva eşyaları
-                          (FURN), şapkalar, hazineler; test kancası __kb
+    └── game.js         ← kulüp, kadro, transfer, lig, kupa, sezon; kayıt "teknik-direktor", test: __td
+                          mac.js: canlı maç motoru ve saha çizimi (K ayarları)
 ```
 
 ## Bilgisayarda oynamak

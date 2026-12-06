@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Teknik Direktör · Egemen ve Enes'in Oyunları</title>
+  <meta name="description" content="Kendi futbol kulübünü kur, 3. Lig'den Süper Lig'e çıkar! Kadronu seç, dizilişini ve oyun tarzını belirle, maçı canlı izlerken oyuncu değiştir, emir ver, penaltı at. Transfer, antrenman, altyapı, stat, kupa ve gol krallığı. Kayıtlı, sezonlar boyu sürer.">
+  <meta name="theme-color" content="#0D1626">
+  <meta property="og:title" content="Teknik Direktör">
+  <meta property="og:description" content="Kulübünü kur, Süper Lig'e çıkar!">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Egemen ve Enes'in Oyunları">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%232E9041'/%3E%3Cpath d='M8 0V16' stroke='%23fff' stroke-opacity='.6'/%3E%3Ccircle cx='8' cy='8' r='4' fill='%23fff'/%3E%3Cpath d='M8 6l2 1.400-.8 2.300H6.800L6 7.400z' fill='%23111'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app" id="app">
+  <header class="bar">
+    <a class="back" href="../index.html" aria-label="Oyunlara dön">← <span class="back-tx">Oyunlar</span></a>
+    <div class="club" id="club"><h1>Teknik Direktör</h1></div>
+    <button class="ib" id="mute" type="button" aria-label="Sesi kapat" aria-pressed="false">♪</button>
+  </header>
+  <nav class="nav" id="nav" hidden></nav>
+  <main class="main" id="main"></main>
+</div>
+<div class="match" id="match" hidden></div>
+<div class="modal" id="modal" hidden></div>
+<div class="toast" id="toast" role="status"></div>
+<script src="mac.js"></script>
+<script src="game.js"></script>
+
+<script>
+  // sayfa adını tekleştir: /index.html ile / aynı satırda toplansın
+  window.goatcounter = {path: function(p){ return p.replace(/index\.html$/, "") || "/"; }};
+</script>
+<script data-goatcounter="https://egemenenes.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
