@@ -38,6 +38,8 @@
     .cover{aspect-ratio:16/9;display:grid;place-items:center;position:relative;overflow:hidden;
       background:radial-gradient(ellipse 60% 70% at 50% 40%, rgba(217,164,65,.18), transparent 70%), #0B1C1F}
     .cover svg{width:34%;height:auto}
+    .cover-zrv{background:#8FD0F0}
+    .cover-zrv svg{width:100%;height:100%}
     .cover-tdr{background:#24803B}
     .cover-tdr svg{width:100%;height:100%}
     .cover-kst{background:linear-gradient(180deg,#7CC8F4,#DDF4FF)}
@@ -481,7 +483,7 @@
   <nav class="groups" aria-label="Oyun grupları">
     <a class="gchip g-egemen" href="#egemen"><i aria-hidden="true"></i>Egemen için <b>48</b></a>
     <a class="gchip g-enes" href="#enes"><i aria-hidden="true"></i>Enes için <b>49</b></a>
-    <a class="gchip g-ikisi" href="#ikisi"><i aria-hidden="true"></i>İkisi birlikte <b>47</b></a>
+    <a class="gchip g-ikisi" href="#ikisi"><i aria-hidden="true"></i>İkisi birlikte <b>48</b></a>
     <a class="gchip g-aile" href="#aile"><i aria-hidden="true"></i>Tüm aile <b>47</b></a>
     <a class="gchip g-ders" href="ders/index.html">📚 Çalışma Köşesi</a>
   </nav>
@@ -1628,8 +1630,7 @@
       <div class="grid" id="grid-enes">
 <!-- enes:yeni oyun buraya, en üste -->
         <a class="game" href="teknik-direktor/index.html">
-          <div class="cover is-new cover-tdr" aria-hidden="true">
-            <span class="new">Yeni</span>
+          <div class="cover cover-tdr" aria-hidden="true">
             <svg viewBox="0 0 164 102" fill="none" preserveAspectRatio="none">
               <rect width="164" height="102" fill="#24803B"/><path d="M0 0H20V102H0ZM41 0H61V102H41ZM82 0H102V102H82ZM123 0H143V102H123Z" fill="#1F7535"/>
               <path d="M6 7H158V95H6ZM82 7V95M6 28H30V74H6M158 28H134V74H158M6 40H14V62H6M158 40H150V62H158" stroke="#fff" stroke-opacity=".75" stroke-width="1.500"/><circle cx="82" cy="51" r="15" stroke="#fff" stroke-opacity=".75" stroke-width="1.500"/>
@@ -2685,9 +2686,29 @@
     </section>
 
     <section class="group g-ikisi" id="ikisi" aria-labelledby="h-ikisi">
-      <div class="group-head"><h2 id="h-ikisi"><i aria-hidden="true"></i>İkisi birlikte</h2><p>İki kişi aynı cihazda · küçüğe yardım ayarları var · 47 oyun</p></div>
+      <div class="group-head"><h2 id="h-ikisi"><i aria-hidden="true"></i>İkisi birlikte</h2><p>İki kişi aynı cihazda · küçüğe yardım ayarları var · 48 oyun</p></div>
       <div class="grid" id="grid-ikisi">
 <!-- ikisi:yeni oyun buraya, en üste -->
+        <a class="game" href="zirve-ikilisi/index.html">
+          <div class="cover is-new cover-zrv" aria-hidden="true">
+            <span class="new">Yeni</span>
+            <svg viewBox="0 0 164 102" fill="none" preserveAspectRatio="none">
+              <circle cx="134" cy="20" r="18" fill="#FFF6C8" opacity=".35"/><circle cx="134" cy="20" r="10" fill="#FFF3B0"/>
+              <path d="M40 102L84 26L112 66L126 50L164 102Z" fill="#9CC4DC"/><path d="M84 26L112 66L134 102H92Z" fill="#7FA6C4"/><path d="M84 26L73 45L79 43L84 49L90 43L97 45Z" fill="#fff"/><path d="M126 50L119 58L126 57L132 59Z" fill="#fff"/>
+              <path d="M0 102V90Q50 82 90 90T164 86V102Z" fill="#3F7F5A"/>
+              <path d="M0 102V42H58L62 48L58 66L64 84L60 102Z" fill="#8C6B50"/><path d="M44 102L52 66L58 46L62 48L58 66L64 84L60 102Z" fill="#5F4636"/><path d="M0 38H58Q66 40 63 48L56 45L48 49L40 45L32 49L24 45L16 49L8 45L0 49Z" fill="#69C148"/>
+              <path d="M45 28L62 41L86 68" stroke="#5A3414" stroke-width="4" stroke-linejoin="round"/><path d="M45 28L62 41L86 68" stroke="#FFD24A" stroke-width="2.400" stroke-linejoin="round"/>
+              <g transform="translate(36 39) rotate(-12)"><path d="M-4 -6L-6 0M4 -6L6 0" stroke="#3A4460" stroke-width="4" stroke-linecap="round"/><rect x="-6" y="-18" width="12" height="13" rx="5" fill="#E8483A"/><path d="M3 -13L12 -11" stroke="#E8483A" stroke-width="4" stroke-linecap="round"/><circle cx="1" cy="-23" r="7" fill="#F8CDA4"/><path d="M-7 -24A8 8 0 0 1 9 -24Z" fill="#E8483A"/><path d="M-8 -24H11" stroke="#B02C22" stroke-width="2.400" stroke-linecap="round"/><circle cx="4" cy="-22" r="1.200" fill="#2A2030"/></g>
+              <g transform="translate(92 88) rotate(14)"><path d="M-3 -6L-6 1M3 -6L3 2" stroke="#3A4460" stroke-width="4" stroke-linecap="round"/><rect x="-6" y="-18" width="12" height="13" rx="5" fill="#2F7DE0"/><path d="M-3 -14L-9 -20" stroke="#2F7DE0" stroke-width="4" stroke-linecap="round"/><circle cx="0" cy="-23" r="7" fill="#F8CDA4"/><path d="M-8 -25A8 8 0 0 1 8 -25Z" fill="#2F7DE0"/><path d="M-7 -25H7" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="0" cy="-34" r="2.600" fill="#fff"/><circle cx="-3" cy="-22" r="1.200" fill="#2A2030"/></g>
+              <g transform="translate(13 40)"><path d="M-5 -5V0M5 -5V0" stroke="#C8BEA8" stroke-width="2.400"/><ellipse cy="-8" rx="8" ry="5" fill="#F8F4EA"/><circle cx="7" cy="-13" r="4" fill="#F8F4EA"/><path d="M5 -17L2 -20M8 -17L6 -21" stroke="#9A8058" stroke-width="1.600" stroke-linecap="round"/><circle cx="8" cy="-13" r=".9" fill="#2A2420"/></g>
+            </svg>
+          </div>
+          <div class="info">
+            <h3>Zirve İkilisi</h3>
+            <p>İki dağcı tek bir iple bağlı! Biri tutunur, öbürü ipte sallanıp karşıya geçer; üstteki alttakini çeker, omuza basıp yüksek duvarlar aşılır. Sönen fenerleri yakın, kayıp keçileri bulun. 4 dağda 12 tırmanış, 45 kar çiçeği, şapkalar ve ipler. Küçüğe yardım var, tek kişi de oynanır.</p>
+            <div class="tags"><span>İkisi birlikte</span><span>İpli tırmanış</span><span>12 zirve</span></div>
+          </div>
+        </a>
         <a class="game" href="ray-ekibi/index.html">
           <div class="cover cover-rye" aria-hidden="true">
             <svg viewBox="0 0 164 102" fill="none" preserveAspectRatio="none">
