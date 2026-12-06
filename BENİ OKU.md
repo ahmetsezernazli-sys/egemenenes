@@ -892,11 +892,16 @@ Oyunlar/
 │   ├── style.css
 │   └── game.js         ← kaynak topla, depo/atölye vagonu, ray döşe, köprü, kristal,
 │                         garaj geliştirmeleri, Rahat mod, yardımcı robot; test kancası __re
-└── kilim-atolyesi/     ← Kilim Atölyesi (Tüm aile): parça seç, kendi kilimini doku
+├── kilim-atolyesi/     ← Kilim Atölyesi (Tüm aile): parça seç, kendi kilimini doku
+│   ├── index.html
+│   ├── style.css
+│   └── game.js         ← 5 desen, nazar boncukları, altın ip, 9 usta görevi (GOALS),
+│                         Küçük yardımı, Kolay/Usta robot, Kilim Duvarı; test kancası __kl
+└── kostebek-komur/     ← Köstebek Kömür (Egemen): toprağı kaz, kardeşleri bul
     ├── index.html
     ├── style.css
-    └── game.js         ← 5 desen, nazar boncukları, altın ip, 9 usta görevi (GOALS),
-                          Küçük yardımı, Kolay/Usta robot, Kilim Duvarı; test kancası __kl
+    └── game.js         ← bölümler (LV), diyarlar (Z), kazılan toprak, akan su, yuva eşyaları
+                          (FURN), şapkalar, hazineler; test kancası __kb
 ```
 
 ## Bilgisayarda oynamak
